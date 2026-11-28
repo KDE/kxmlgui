@@ -389,19 +389,21 @@ void KShortcutsEditorPrivate::allDefault()
         KShortcutsEditorItem *item = static_cast<KShortcutsEditorItem *>(*it);
         QAction *act = item->m_action;
 
-        QList<QKeySequence> defaultShortcuts = act->property("defaultShortcuts").value<QList<QKeySequence>>();
+        const QList<QKeySequence> defaultShortcuts = act->property("defaultShortcuts").value<QList<QKeySequence>>();
         if (act->shortcuts() != defaultShortcuts) {
-            QKeySequence primary = defaultShortcuts.isEmpty() ? QKeySequence() : defaultShortcuts.at(0);
-            QKeySequence alternate = defaultShortcuts.size() <= 1 ? QKeySequence() : defaultShortcuts.at(1);
-            changeKeyShortcut(item, LocalPrimary, primary);
-            changeKeyShortcut(item, LocalAlternate, alternate);
+            item->setLocalKeySequences(defaultShortcuts);
+            Q_EMIT q->keyChange();
+            item->setText(LocalPrimary, primarySequence(defaultShortcuts).toString(QKeySequence::NativeText));
+            item->setText(LocalAlternate, alternateSequence(defaultShortcuts).toString(QKeySequence::NativeText));
         }
 
 #if HAVE_GLOBALACCEL
-        if (KGlobalAccel::self()->shortcut(act) != KGlobalAccel::self()->defaultShortcut(act)) {
-            QList<QKeySequence> defaultShortcut = KGlobalAccel::self()->defaultShortcut(act);
-            changeKeyShortcut(item, GlobalPrimary, primarySequence(defaultShortcut));
-            changeKeyShortcut(item, GlobalAlternate, alternateSequence(defaultShortcut));
+        const QList<QKeySequence> defaultGlobalShortcuts = KGlobalAccel::self()->defaultShortcut(act);
+        if (KGlobalAccel::self()->shortcut(act) != defaultGlobalShortcuts) {
+            item->setGlobalKeySequences(defaultGlobalShortcuts);
+            Q_EMIT q->keyChange();
+            item->setText(GlobalPrimary, primarySequence(defaultGlobalShortcuts).toString(QKeySequence::NativeText));
+            item->setText(GlobalAlternate, alternateSequence(defaultGlobalShortcuts).toString(QKeySequence::NativeText));
         }
 #endif
     }

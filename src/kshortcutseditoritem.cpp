@@ -19,9 +19,13 @@
 #include <QAction>
 #include <QTreeWidgetItem>
 
+#include <iterator>
+
 #if HAVE_GLOBALACCEL
 #include <KGlobalAccel>
 #endif
+
+static constexpr int VisibleShortcutSlots = 2;
 
 KShortcutsEditorItem::KShortcutsEditorItem(QTreeWidgetItem *parent, QAction *action)
     : QTreeWidgetItem(parent, ActionItem)
@@ -232,6 +236,68 @@ void KShortcutsEditorItem::setKeySequence(uint column, const QKeySequence &seq)
     }
 
     updateModified();
+}
+
+void KShortcutsEditorItem::removeKeySequence(const QKeySequence &seq)
+{
+    if (seq.isEmpty()) {
+        return;
+    }
+
+    QList<QKeySequence> ks = m_action->shortcuts();
+
+    bool changed = false;
+    for (auto it = ks.rbegin(); it != ks.rend();) {
+        const bool isTrailing = it == ks.rbegin();
+        bool eraseItem = false;
+
+        if (it->isEmpty()) {
+            eraseItem = isTrailing;
+        } else if (it->matches(seq) != QKeySequence::NoMatch || seq.matches(*it) != QKeySequence::NoMatch) {
+            const int slotIndex = ks.rend() - it - 1;
+            if (isTrailing || slotIndex >= VisibleShortcutSlots) {
+                eraseItem = true;
+            } else {
+                *it = QKeySequence(); // keep Main/Alternate columns aligned
+            }
+            changed = true;
+        }
+
+        if (eraseItem) {
+            // erase() advances the reverse iterator to the preceding element
+            it = std::make_reverse_iterator(ks.erase(std::next(it).base()));
+        } else {
+            ++it;
+        }
+    }
+
+    if (!changed) {
+        return;
+    }
+
+    setLocalKeySequences(ks);
+}
+
+void KShortcutsEditorItem::setLocalKeySequences(const QList<QKeySequence> &seqs)
+{
+    if (!m_oldLocalShortcut) {
+        m_oldLocalShortcut = m_action->shortcuts();
+    }
+    m_action->setShortcuts(seqs);
+    updateModified();
+}
+
+void KShortcutsEditorItem::setGlobalKeySequences(const QList<QKeySequence> &seqs)
+{
+#if HAVE_GLOBALACCEL
+    if (!m_oldGlobalShortcut) {
+        m_oldGlobalShortcut = KGlobalAccel::self()->shortcut(m_action);
+    }
+    KGlobalAccel::self()->setShortcut(m_action, seqs, KGlobalAccel::NoAutoloading);
+    updateModified();
+#else
+    Q_UNUSED(seqs)
+#endif
 }
 
 // our definition of modified is "modified since the chooser was shown".

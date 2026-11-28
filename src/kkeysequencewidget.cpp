@@ -30,6 +30,28 @@
 
 static constexpr QStringView inputRecordingMarkupSuffix(u" …");
 
+static bool keySequencesConflict(const QKeySequence &a, const QKeySequence &b)
+{
+    return !a.isEmpty() && !b.isEmpty() //
+        && (a.matches(b) != QKeySequence::NoMatch || b.matches(a) != QKeySequence::NoMatch);
+}
+
+static QList<QKeySequence> conflictingShortcutsFor(const QList<QKeySequence> &shortcuts, const QKeySequence &needle)
+{
+    QList<QKeySequence> conflicts;
+    if (needle.isEmpty()) {
+        return conflicts;
+    }
+
+    for (const QKeySequence &sequence : shortcuts) {
+        if (keySequencesConflict(sequence, needle)) {
+            conflicts.append(sequence);
+        }
+    }
+
+    return conflicts;
+}
+
 static bool shortcutsConflictWith(const QList<QKeySequence> &shortcuts, const QKeySequence &needle)
 {
     if (needle.isEmpty()) {
@@ -37,12 +59,7 @@ static bool shortcutsConflictWith(const QList<QKeySequence> &shortcuts, const QK
     }
 
     for (const QKeySequence &sequence : shortcuts) {
-        if (sequence.isEmpty()) {
-            continue;
-        }
-
-        if (sequence.matches(needle) != QKeySequence::NoMatch //
-            || needle.matches(sequence) != QKeySequence::NoMatch) {
+        if (keySequencesConflict(sequence, needle)) {
             return true;
         }
     }
@@ -171,9 +188,10 @@ bool KKeySequenceWidgetPrivate::promptStealLocalShortcut(const QList<QAction *> 
 
     QString conflictingShortcuts;
     for (const QAction *action : actions) {
-        conflictingShortcuts += i18n("Shortcut '%1' for action '%2'\n",
-                                     action->shortcut().toString(QKeySequence::NativeText),
-                                     KLocalizedString::removeAcceleratorMarker(action->text()));
+        const QList<QKeySequence> conflicts = conflictingShortcutsFor(action->shortcuts(), seq);
+        Q_ASSERT(!conflicts.isEmpty());
+        const QString shortcutText = QKeySequence::listToString(conflicts, QKeySequence::NativeText);
+        conflictingShortcuts += i18n("Shortcut '%1' for action '%2'\n", shortcutText, KLocalizedString::removeAcceleratorMarker(action->text()));
     }
     QString message = i18ncp("%1 is the number of ambiguous shortcut clashes (hidden)",
                              "The \"%2\" shortcut is ambiguous with the following shortcut.\n"

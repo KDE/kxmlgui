@@ -14,11 +14,12 @@ ecm_add_tests(
 )
 ecm_add_tests(
    kmainwindow_unittest.cpp
+   kshortcutseditor_unittest.cpp
    ktoolbar_unittest.cpp
    ktooltiphelper_unittest.cpp
    kxmlgui_unittest.cpp
    GUI
-   LINK_LIBRARIES Qt6::Test KF6::IconThemes KF6::XmlGui
+   LINK_LIBRARIES Qt6::Test KF6::I18n KF6::IconThemes KF6::XmlGui
 )
 
 set_tests_properties(ktoolbar_unittest PROPERTIES RUN_SERIAL TRUE) # it wipes out ~/.qttest/share

@@ -71,19 +71,9 @@ void KShortcutsEditorDelegate::stealShortcut(const QKeySequence &seq, QAction *a
         if (item && item->data(0, ObjectRole).value<QObject *>() == action) {
             // We found the action, snapshot the current state. Steal the
             // shortcut. We will save the change later.
-            const QList<QKeySequence> cut = action->shortcuts();
-            const QKeySequence primary = cut.isEmpty() ? QKeySequence() : cut.at(0);
-            const QKeySequence alternate = cut.size() <= 1 ? QKeySequence() : cut.at(1);
-
-            if (primary.matches(seq) != QKeySequence::NoMatch //
-                || seq.matches(primary) != QKeySequence::NoMatch) {
-                item->setKeySequence(LocalPrimary, QKeySequence());
-            }
-
-            if (alternate.matches(seq) != QKeySequence::NoMatch //
-                || seq.matches(alternate) != QKeySequence::NoMatch) {
-                item->setKeySequence(LocalAlternate, QKeySequence());
-            }
+            item->removeKeySequence(seq);
+            item->setText(LocalPrimary, item->keySequence(LocalPrimary).toString(QKeySequence::NativeText));
+            item->setText(LocalAlternate, item->keySequence(LocalAlternate).toString(QKeySequence::NativeText));
             break;
         }
     }

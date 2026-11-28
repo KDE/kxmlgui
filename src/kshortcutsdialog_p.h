@@ -263,6 +263,9 @@ public:
 
     QKeySequence keySequence(uint column) const;
     void setKeySequence(uint column, const QKeySequence &seq);
+    void removeKeySequence(const QKeySequence &seq);
+    void setLocalKeySequences(const QList<QKeySequence> &seqs);
+    void setGlobalKeySequences(const QList<QKeySequence> &seqs);
 
     bool isModified(uint column) const;
     bool isModified() const;
