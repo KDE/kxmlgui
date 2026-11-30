@@ -339,13 +339,7 @@ QStringList KSwitchLanguageDialogPrivate::applicationLanguageList()
         languagesList = QString::fromLatin1(languageCode).split(QLatin1Char(':'));
     }
     if (languagesList.isEmpty()) {
-        QLocale l;
-        languagesList = l.uiLanguages();
-
-        // We get en-US here but we use en_US
-        for (auto &language : languagesList) {
-            language.replace(QLatin1Char('-'), QLatin1Char('_'));
-        }
+        languagesList = QLocale().uiLanguages(QLocale::TagSeparator::Underscore);
     }
 
     for (int i = 0; i < languagesList.count();) {
