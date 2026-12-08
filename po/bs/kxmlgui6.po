@@ -1,7 +1,7 @@
 # translation of kdelibs4.po to bosanski
 # Bosnian translation of kdelibs4
 # Initially converted from translation of kdelibs4.po by
-# Samir RibiÄ‡ <Samir.ribic@etf.unsa.ba>
+# Samir Ribić <Samir.ribic@etf.unsa.ba>
 # Marko Rosic <roske@kde.org.yu>, 2003.
 # Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004, 2005.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010.
@@ -9,21 +9,22 @@
 # Dalibor Djuric <daliborddjuric@gmail.com>, 2010.
 # KDE 4 <megaribi@epn.ba>, 2011.
 # irfan <irfankurtagic@outlook.com>, 2022.
+# SPDX-FileCopyrightText: 2026 Bolja škola <boljaskola@proton.me>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 00:58+0000\n"
-"PO-Revision-Date: 2022-03-20 12:04+0100\n"
-"Last-Translator: irfan <irfankurtagic@outlook.com>\n"
-"Language-Team: English <kde-i18n-doc@kde.org>\n"
+"PO-Revision-Date: 2026-12-02 22:11+0100\n"
+"Last-Translator: Bolja škola <boljaskola@proton.me>\n"
+"Language-Team: Bosnian <kde-i18n-doc@kde.org>\n"
 "Language: bs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 21.12.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Launchpad-Export-Date: 2013-12-22 05:52+0000\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
@@ -33,13 +34,13 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "About %1"
-msgstr "O modulu %1 "
+msgstr "O programu %1"
 
 #: kaboutapplicationdialog.cpp:78 kaboutplugindialog.cpp:84
 #, kde-format
 msgctxt "@title:tab"
 msgid "About"
-msgstr "O programu "
+msgstr "O programu"
 
 #: kaboutapplicationdialog.cpp:84
 #, kde-format
@@ -54,13 +55,13 @@ msgid "Author"
 msgid_plural "Authors"
 msgstr[0] "Autor"
 msgstr[1] "Autori"
-msgstr[2] "Autore"
+msgstr[2] "Autori"
 
 #: kaboutapplicationdialog.cpp:101 kaboutplugindialog.cpp:99
 #, kde-format
 msgctxt "@title:tab"
 msgid "Thanks To"
-msgstr "Zahvaljujući"
+msgstr "Zahvale"
 
 #: kaboutapplicationdialog.cpp:108 kaboutplugindialog.cpp:105
 #, kde-format
@@ -75,11 +76,9 @@ msgid "About KDE"
 msgstr "O KDE-u"
 
 #: kaboutkdedialog_p.cpp:34
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><font size=\"5\">%1</font><br /><b>Version %2</b><br />&nbsp;</html>"
+#, kde-format
 msgid "<html><font size=\"5\">KDE</font><br />Be Free!</html>"
-msgstr "<html><font size=\"5\">%1</font><br /><b>izdanje %2</b><br />Â </html>"
+msgstr "<html><font size=\"5\">KDE</font><br />Budite slobodni!</html>"
 
 #: kaboutkdedialog_p.cpp:45
 #, kde-format
@@ -95,16 +94,16 @@ msgid ""
 "href=\"%3\">%3</a> for more information about the KDE community and the "
 "software we produce.</html>"
 msgstr ""
-"<html><b>KDE</b> je svetska zajednica softverskih inženjera, umetnika, "
-"pisaca, prevodilaca i kreatora koji su posvećeni razvoju <a href="
-"\"%1\">slobodnog softvera</a>. KDE proizvodi Plasma desktop okruženje, "
-"stotine aplikacija i mnoge softverske biblioteke koje ih podržavaju.<br /"
-"><br />KDE je kooperativno preduzeće: nijedan entitet ne kontroliše njegov "
-"pravac ili proizvode. Umesto toga, radimo zajedno na postizanju zajedničkog "
-"cilja izgradnje najboljeg besplatnog softvera na svetu. Svi su dobrodošli da "
-"se <a href=\"%2\">pridruže i doprinesu</a> KDE-u, uključujući i vas.<br /"
-"><br />Posjetite <a href=\"%3\">%3</a> za više informacija o KDE zajednici i "
-"softveru koji proizvodimo.</html>"
+"<html><b>KDE</b> je globalna zajednica softverskih inženjera, umjetnika, "
+"pisaca, prevodilaca i stvaralaca posvećenih razvoju <a href=\"%1\">slobodnog "
+"softvera</a>. KDE razvija radno okruženje Plasma, stotine aplikacija, kao i "
+"brojne softverske biblioteke koje ih podržavaju.<br /><br />KDE je "
+"zajednički poduhvat: nijedan pojedinačni subjekt ne kontroliše njegov pravac "
+"razvoja ni proizvode. Umjesto toga, sarađujemo kako bismo ostvarili "
+"zajednički cilj – stvaranje najboljeg slobodnog softvera na svijetu. Svi su "
+"dobrodošli da se <a href=\"%2\">pridruže i doprinesu</a> KDE-u, uključujući "
+"i vas.<br /><br />Posjetite <a href=\"%3\">%3</a> za više informacija o KDE "
+"zajednici i softveru koji razvijamo.</html>"
 
 #: kaboutkdedialog_p.cpp:66
 #, kde-format
@@ -117,27 +116,18 @@ msgid ""
 "improvement then you are welcome to use the bug tracking system to register "
 "your wish. Make sure you use the severity called \"Wishlist\".</html>"
 msgstr ""
-"<html><p>Softver uvijek moÅ¾e biti poboljÅ¡an, i tim KDEâ€‘a postojano radi "
-"na tome. Ipak, vi â€” korisnik â€” morate izvijestiti programere kada neÅ¡to "
-"ne radi kako je oÄekivano, ili moÅ¾e biti uraÄ‘eno na bolji naÄin.</p><p>KDE "
-"posjeduje sistem za praÄ‡enje greÅ¡aka. Posjetite <link url='%1'>%1</link> "
-"ili upotrijebite dijalog <interface>Prijavi greÅ¡ku...</interface> iz menija "
-"<interface>PomoÄ‡</interface>, kako biste prijavili uoÄene probleme.</"
-"p><p>Ukoliko imate prijedlog za poboljÅ¡anje, takoÄ‘e moÅ¾ete iskoristiti "
-"sitim za praÄ‡enje greÅ¡aka da registrujete svoju Å¾elju. Ne zaboravite da "
-"tada ozbiljnost izvjeÅ¡taja postavite na <i>wishlist</i> (spisak Å¾elja).</"
-"p></html>"
+"<html>Softver se uvijek može poboljšati, a KDE tim je spreman na to. "
+"Međutim, vi – korisnik – morate nam reći kada nešto ne funkcioniše očekivano "
+"ili kada bi se nešto moglo uraditi bolje.<br /><br />KDE posjeduje sistem za "
+"praćenje grešaka. Posjetite <a href=\"%1\">%1</a> ili upotrijebite dijalog "
+"„Prijavi grešku...” („Report Bug...”) u meniju „Pomoć” („Help”) kako biste "
+"prijavili greške.<br /><br />Ako imate prijedlog za poboljšanje, slobodno "
+"iskoristite sistem za praćenje grešaka kako biste zabilježili svoju želju. "
+"Obavezno odaberite nivo ozbiljnosti pod nazivom „Wishlist” (lista želja).</"
+"html>"
 
 #: kaboutkdedialog_p.cpp:85
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html>You do not have to be a software developer to be a member of the "
-#| "KDE team. You can join the national teams that translate program "
-#| "interfaces. You can provide graphics, themes, sounds, and improved "
-#| "documentation. You decide!<br /><br />Visit <a href=\"%1\">%1</a> for "
-#| "information on some projects in which you can participate.<br /><br />If "
-#| "you need more information or documentation, then a visit to <a href="
-#| "\"%2\">%2</a> will provide you with what you need.</html>"
+#, kde-format
 msgid ""
 "<html>You do not have to be a software developer to be a member of the KDE "
 "team. You can join the language teams that translate program interfaces. You "
@@ -147,13 +137,13 @@ msgid ""
 "documentation, then a visit to <a href=\"%2\">%2</a> will provide you with "
 "what you need.</html>"
 msgstr ""
-"<html><p>Ne morate biti programer da biste postali Älan tima. MoÅ¾ete se "
-"pridruÅ¾iti jeziÄkim timovima koji prevode programska suÄelja. MoÅ¾ete "
-"crtati grafiku, teme, snimati zvuke, ili pisati dokumentaciju. Na vama je da "
-"odluÄite!</p><p>Posjetite <link url='%1'>%1</link> za detalje o nekim "
-"projektima u kojima moÅ¾ete uÄestvovati.</p><p>Ako vam je potrebno "
-"joÅ¡ informacija ili dokumentacije, posjetite <link url='%2'>%2</link> i "
-"pronaÄ‡i Ä‡ete Å¡to vas zanima.</p></html>"
+"<html>Ne morate biti softverski programer da biste postali član KDE tima. "
+"Možete se pridružiti jezičkim timovima koji prevode programske interfejse. "
+"Možete doprinijeti grafikom, temama, zvukovima i poboljšanom dokumentacijom. "
+"Vi odlučujete!<br /><br />Posjetite <a href=\"%1\">%1</a> za informacije o "
+"nekim projektima u kojima možete učestvovati.<br /><br />Ako vam je potrebno "
+"više informacija ili dokumentacije, posjetite <a href=\"%2\">%2</a> – tamo "
+"ćete pronaći ono što tražite.</html>"
 
 #: kaboutkdedialog_p.cpp:108
 #, kde-format
@@ -171,30 +161,30 @@ msgid ""
 "described at <a href=\"%2\">%2</a>.<br /><br />Thank you very much in "
 "advance for your support.</html>"
 msgstr ""
-"<html><p>Softver KDEâ€‘a je dostupan besplatno, i to Ä‡e uvijek biti tako, "
-"ali se u njegovo stvaranje ulaÅ¾u sredstva.</p><p>Radi podrÅ¡ke razvoju, "
-"zajednica KDEâ€‘a je oformila KDE e.V., neprofitnu organizaciju sa "
-"sjediÅ¡tem u NjemaÄkoj. KDE e.V. predstavlja zajednicu KDEâ€‘a u pravnim i "
-"finansijskim pitanjima. Pogledajte <link url='%1'>%1</link> za informacije o "
-"KDEâ€‘u e.V..</p><p>KDEâ€‘u znaÄe raznovrsni vidovi podrÅ¡ke, ukljuÄujuÄ‡i i "
-"finansijsku. NovÄanim sredstvima pokrivamo izdatke nastale tokom "
-"doprinoÅ¡enja, Älanovima i drugima. Sredstva se takoÄ‘e koriste za zakonsku "
-"zaÅ¡titu i organizovanje konferencija i susreta.</p><p>Å½elimo da vas "
-"podstaknemo da podrÅ¾ite KDE novÄanom donacijom, na jedan od naÄina opisanih "
-"na <link url='%2'>%2</link>.</p><p>Unaprijed vam se zahvaljujemo na podrÅ¡ci."
-"</p></html>"
+"<html>KDE softver je i uvijek će biti dostupan besplatno, međutim, njegov "
+"razvoj nije besplatan.<br /><br />Kako bi podržala razvoj, KDE zajednica je "
+"osnovala KDE e.V., neprofitnu organizaciju pravno registrovanu u Njemačkoj. "
+"KDE e.V. zastupa KDE zajednicu u pravnim i finansijskim pitanjima. Više "
+"informacija o KDE e.V. potražite na <a href=\"%1\">%1</a>.<br /><br />KDE "
+"ima koristi od različitih oblika doprinosa, uključujući i finansijske. "
+"Sredstva koristimo za nadoknadu troškova koje članovi i drugi saradnici "
+"imaju tokom svog rada na projektu. Također, sredstva se koriste za pravnu "
+"podršku, kao i za organizaciju konferencija i sastanaka. <br /> <br /"
+">Pozivamo vas da podržite naš rad finansijskom donacijom, na jedan od načina "
+"opisanih na <a href=\"%2\">%2</a>.<br /><br />Hvala vam unaprijed na vašoj "
+"podršci.</html>"
 
 #: kaboutkdedialog_p.cpp:128
 #, kde-format
 msgctxt "@title:tab About KDE"
 msgid "&About"
-msgstr "&O projektu "
+msgstr "&O projektu"
 
 #: kaboutkdedialog_p.cpp:129
 #, kde-format
 msgctxt "@title:tab"
 msgid "&Report Bugs or Wishes"
-msgstr "Prijavite &greške ili želje "
+msgstr "Prijavite &greške ili predložite poboljšanja"
 
 #: kaboutkdedialog_p.cpp:130
 #, kde-format
@@ -206,7 +196,7 @@ msgstr "&Pridružite se KDE-u"
 #, kde-format
 msgctxt "@title:tab"
 msgid "&Support KDE"
-msgstr "&Podržite KDE"
+msgstr "Po&držite KDE"
 
 #: kabstractaboutdialog_p.cpp:47
 #, kde-format
@@ -220,13 +210,10 @@ msgid "License: %1"
 msgstr "Licenca: %1"
 
 #: kabstractaboutdialog_p.cpp:118
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info:tooltip %1 is the tooltip of an action, %2 is its keyboard shorcut"
-#| msgid "%1 (%2)"
+#, kde-format
 msgctxt "@info Platform name"
 msgid "%1 (%2)"
-msgstr "%1 (%2) "
+msgstr "%1 (%2)"
 
 #: kabstractaboutdialog_p.cpp:123
 #, kde-format
@@ -237,7 +224,7 @@ msgstr "KDE Frameworks"
 #, kde-format
 msgctxt "@info"
 msgid "Collection of libraries created by the KDE Community to extend Qt."
-msgstr ""
+msgstr "Zbirka biblioteka koje je KDE zajednica razvila kako bi proširila Qt."
 
 #: kabstractaboutdialog_p.cpp:128
 #, kde-format
@@ -248,52 +235,48 @@ msgstr "Qt"
 #, kde-format
 msgctxt "@info"
 msgid "Cross-platform application development framework."
-msgstr ""
+msgstr "Okvir za razvoj aplikacija za više platformi."
 
 #: kabstractaboutdialog_p.cpp:130
-#, fuzzy, kde-format
-#| msgid "%1 (built against %2)"
+#, kde-format
 msgid "Using %1 and built against %2"
-msgstr "%1 (izgrađen protiv %2)"
+msgstr "Aplikacija koristi %1, a pri njenoj izgradnji korišten je %2."
 
 #: kabstractaboutdialog_p.cpp:136
 #, kde-format
 msgctxt "Linux packaging format"
 msgid "Flatpak"
-msgstr ""
+msgstr "Flatpak"
 
 #: kabstractaboutdialog_p.cpp:139
 #, kde-format
 msgctxt "Linux packaging format"
 msgid "Snap"
-msgstr ""
+msgstr "Snap"
 
 #: kabstractaboutdialog_p.cpp:142
-#, fuzzy, kde-format
-#| msgctxt "@option:check A filter on file type"
-#| msgid "Images"
+#, kde-format
 msgctxt "Linux packaging format"
 msgid "AppImage"
-msgstr "Slike"
+msgstr "AppImage"
 
 #: kabstractaboutdialog_p.cpp:145
 #, kde-format
 msgctxt "@info"
 msgid "Distribution method."
-msgstr ""
+msgstr "Način distribucije."
 
 #: kabstractaboutdialog_p.cpp:148
 #, kde-format
 msgctxt "@info"
 msgid "Underlying platform."
-msgstr ""
+msgstr "Platforma na kojoj se aplikacija pokreće."
 
 #: kabstractaboutdialog_p.cpp:176
-#, fuzzy, kde-format
-#| msgid "Visit component's homepage"
+#, kde-format
 msgctxt "@action:button"
 msgid "Visit component's homepage"
-msgstr "Posetite početnu stranicu komponente"
+msgstr "Posjeti početnu stranicu komponente"
 
 #: kabstractaboutdialog_p.cpp:177
 #, kde-format
@@ -302,56 +285,42 @@ msgid ""
 "Visit components's homepage\n"
 "%1"
 msgstr ""
-"Posetite početnu stranicu komponenti\n"
-" %1"
+"Posjeti početnu stranicu komponente\n"
+"%1"
 
 #: kabstractaboutdialog_p.cpp:199
-#, fuzzy, kde-format
-#| msgid "Copy selection to clipboard"
+#, kde-format
 msgctxt "@action:button"
 msgid "Copy to Clipboard"
-msgstr "Kopiraj izabrane objekte u meÄ‘uspremnik"
+msgstr "Kopiraj u međuspremnik"
 
 #: kabstractaboutdialog_p.cpp:259
-#, fuzzy, kde-format
-#| msgid "Visit contributor's homepage"
+#, kde-format
 msgctxt "@action:button"
 msgid "Visit author's homepage"
-msgstr "Posjeti domaÄ‡u stranicu doprinosioca"
+msgstr "Posjeti početnu stranicu autora"
 
 #: kabstractaboutdialog_p.cpp:260
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "Visit contributor's homepage\n"
-#| "%1"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Visit author's homepage\n"
 "%1"
 msgstr ""
-"Posjeti stranicu doprinosioca\n"
-" %1"
+"Posjeti početnu stranicu autora\n"
+"%1"
 
 #: kabstractaboutdialog_p.cpp:274
-#, fuzzy, kde-format
-#| msgctxt "Action to send an email to a contributor"
-#| msgid "Email contributor"
+#, kde-format
 msgctxt "@action:button Send an email to a contributor"
 msgid "Email contributor"
-msgstr "Eâ€‘poÅ¡ta za doprinosioca"
+msgstr "Pošalji e-poštu saradniku"
 
 #: kabstractaboutdialog_p.cpp:275
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip Action to send an email to a contributor"
-#| msgid ""
-#| "Email contributor\n"
-#| "%1"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Email contributor: %1"
-msgstr ""
-"Email doprionosioc\n"
-" %1"
+msgstr "Pošalji e-poštu saradniku: %1"
 
 #: kabstractaboutdialog_p.cpp:314
 #, kde-format
@@ -360,6 +329,8 @@ msgid ""
 "Please use %1 to report bugs.<br/>If you have questions or need help, please "
 "visit %2.<br/>"
 msgstr ""
+"Prijavite greške putem %1.<br/>Ako imate pitanja ili vam treba pomoć, "
+"posjetite %2.<br/>"
 
 #: kabstractaboutdialog_p.cpp:324
 #, kde-format
@@ -374,27 +345,27 @@ msgid ""
 "from the 'Settings' menu to solve the ambiguity.\n"
 "No action will be triggered."
 msgstr ""
-"Ključni niz '%1' je dvosmislen. Koristite „Konfigurišite prečice na "
-"tastaturi“\n"
-" iz menija „Podešavanja“ da biste rešili nejasnoću.\n"
-" Neće biti pokrenuta nikakva radnja."
+"Kombinacija tipki „%1“ dodijeljena je većem broju radnji. Odaberite „Podesi "
+"prečice na tastaturi“\n"
+"u meniju „Postavke“ da otklonite sukob.\n"
+"Nijedna radnja neće biti pokrenuta."
 
 #: kactionconflictdetector_p.h:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Ambiguous shortcut detected"
-msgstr "Otkrivena je dvosmislena prečica"
+msgstr "Otkriven sukob prečica"
 
 #: kbugreport.cpp:68
 #, kde-format
 msgctxt "@title:window"
 msgid "Submit Bug Report"
-msgstr "Pošaljite izveštaj o grešci"
+msgstr "Pošalji izvještaj o grešci"
 
 #: kbugreport.cpp:90
 #, kde-format
 msgid "Submit Bug Report"
-msgstr "PoÅ¡alji izvjeÅ¡taj o greÅ¡ci"
+msgstr "Pošalji izvještaj o grešci"
 
 #: kbugreport.cpp:102
 #, kde-format
@@ -402,13 +373,14 @@ msgid ""
 "The application for which you wish to submit a bug report - if incorrect, "
 "please use the Report Bug menu item of the correct application"
 msgstr ""
-"Program za koji Å¾elite da prijavite greÅ¡ku â€” ako nije ovaj, upotrijebite "
-"stavku Prijavi greÅ¡ku... u meniju pomoÄ‡i tog programa."
+"Aplikacija za koju želite prijaviti grešku. Ako je prikazana pogrešna "
+"aplikacija, odaberite stavku menija „Prijavi grešku…“ u odgovarajućoj "
+"aplikaciji."
 
 #: kbugreport.cpp:103
 #, kde-format
 msgid "Application: "
-msgstr "Program: "
+msgstr "Aplikacija: "
 
 #: kbugreport.cpp:113
 #, kde-format
@@ -416,25 +388,24 @@ msgid ""
 "The version of this application - please make sure that no newer version is "
 "available before sending a bug report"
 msgstr ""
-"Verzija ovog programa â€” provjerite da li postoji novija prije nego Å¡to "
-"poÅ¡aljete izvjeÅ¡taj o greÅ¡ci."
+"Verzija ove aplikacije. Prije slanja izvještaja o grešci provjerite da "
+"novija verzija nije dostupna."
 
 #: kbugreport.cpp:114
 #, kde-format
 msgid "Version:"
-msgstr "Izdanje:"
+msgstr "Verzija:"
 
 #: kbugreport.cpp:119
 #, kde-format
 msgid "no version set (programmer error)"
-msgstr "verzija nije postavljena (greÅ¡ka programera)"
+msgstr "verzija nije postavljena (greška programera)"
 
 #: kbugreport.cpp:123
-#, fuzzy, kde-format
-#| msgid "KDE Frameworks"
+#, kde-format
 msgctxt "%1 is the program version, %2 is the kde framework version"
 msgid "%1 with KDE Frameworks %2"
-msgstr "KDE Frameworks"
+msgstr "%1 uz KDE Frameworks %2"
 
 #: kbugreport.cpp:131
 #, kde-format
@@ -442,35 +413,28 @@ msgid "OS:"
 msgstr "OS:"
 
 #: kbugreport.cpp:136
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info:tooltip %1 is the tooltip of an action, %2 is its keyboard shorcut"
-#| msgid "%1 (%2)"
+#, kde-format
 msgctxt ""
 "%1 is the operating system name, e.g. 'Windows 10', %2 is the CPU "
 "architecture, e.g. 'x86_64'"
 msgid "%1 (%2)"
-msgstr "%1 (%2) "
+msgstr "%1 (%2)"
 
 #: kbugreport.cpp:143
-#, fuzzy, kde-format
-#| msgid "%1 %2, %3"
+#, kde-format
 msgctxt ""
 "%1 is the operating system name, e.g. 'Fedora Linux', %2 is the operating "
 "system version, e.g. '35', %3 is the CPU architecture, e.g. 'x86_64'"
 msgid "%1 %2 (%3)"
-msgstr "%1 %2, %3"
+msgstr "%1 %2 (%3)"
 
 #: kbugreport.cpp:149
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info:tooltip %1 is the tooltip of an action, %2 is its keyboard shorcut"
-#| msgid "%1 (%2)"
+#, kde-format
 msgctxt ""
 "%1 is the operating system name, e.g. 'Fedora Linux', %2 is the CPU "
 "architecture, e.g. 'x86_64'"
 msgid "%1 (%2)"
-msgstr "%1 (%2) "
+msgstr "%1 (%2)"
 
 #: kbugreport.cpp:163
 #, kde-format
@@ -480,10 +444,10 @@ msgid ""
 "where you will find a form to fill in. The information displayed above will "
 "be transferred to that server.</qt>"
 msgstr ""
-"<qt>Da biste poslali izveštaj o grešci, kliknite na dugme ispod. Ovo će "
-"otvoriti prozor veb pregledača na <a href=\"https://bugs.kde.org\">https://"
-"bugs.kde.org</a> gde ćete pronaći obrazac koji treba da popunite. Prikazane "
-"informacije gore će biti preneto na taj server.</qt>"
+"<qt>Za slanje izvještaja o grešci kliknite na dugme ispod. Otvorit će se "
+"prozor web-preglednika sa stranicom <a href=\"https://bugs.kde.org\">https://"
+"bugs.kde.org</a>, na kojoj ćete pronaći obrazac za popunjavanje. Gore "
+"prikazani podaci bit će poslani tom serveru.</qt>"
 
 #: kbugreport.cpp:169
 #, kde-format
@@ -491,8 +455,8 @@ msgid ""
 "<qt>To submit a bug report, click on the button below. This will open a web "
 "browser window on <a href=\"%1\">%2</a>.</qt>"
 msgstr ""
-"<qt>Da biste poslali izveštaj o grešci, kliknite na dugme ispod. Ovo će "
-"otvoriti prozor veb pregledača na <a href=\"%1\">%2</a>.</qt>"
+"<qt>Za slanje izvještaja o grešci kliknite na dugme ispod. Otvorit će se "
+"prozor web-preglednika sa stranicom <a href=\"%1\">%2</a>.</qt>"
 
 #: kbugreport.cpp:186
 #, kde-format
@@ -504,26 +468,25 @@ msgstr "&Pokreni čarobnjak za prijavu grešaka"
 #, kde-format
 msgctxt "@action:button"
 msgid "&Submit Bug Report"
-msgstr "&Pošalji izveštaj o grešci"
+msgstr "Pošalji &izvještaj o grešci"
 
 #: kcheckaccelerators.cpp:121
 #, kde-format
 msgctxt "@title:window"
 msgid "Dr. Klash' Accelerator Diagnosis"
-msgstr "Dijagnoza preÄica Dr. Sudara"
+msgstr "Dr. Klash – dijagnostika pristupnih tipki"
 
 #: kcheckaccelerators.cpp:128
 #, kde-format
 msgctxt "@option:check"
 msgid "Disable automatic checking"
-msgstr "IskljuÄi automatsku provjeru"
+msgstr "Isključi automatsku provjeru"
 
 #: kcheckaccelerators.cpp:174
 #, kde-format
 msgid "<h2>Accelerators changed</h2>"
-msgstr "<h2>PreÄice su izmijenjene</h2>"
+msgstr "<h2>Pristupne tipke su izmijenjene</h2>"
 
-# >> @title:window
 #: kcheckaccelerators.cpp:178 kcheckaccelerators.cpp:182
 #, kde-format
 msgid "Old Text"
@@ -537,19 +500,18 @@ msgstr "Novi tekst"
 #: kcheckaccelerators.cpp:182
 #, kde-format
 msgid "<h2>Accelerators removed</h2>"
-msgstr "<h2>PreÄice su uklonjene</h2>"
+msgstr "<h2>Pristupne tipke su uklonjene</h2>"
 
 #: kcheckaccelerators.cpp:186
 #, kde-format
 msgid "<h2>Accelerators added (just for your info)</h2>"
-msgstr "<h2>PreÄice su dodate (tek da znate)</h2>"
+msgstr "<h2>Pristupne tipke su dodane (informativno)</h2>"
 
-# >> @title:window
 #: kedittoolbar.cpp:353
 #, kde-format
 msgctxt "@title:window"
 msgid "Change Text"
-msgstr "Promjeni teksta "
+msgstr "Promijeni tekst"
 
 #: kedittoolbar.cpp:363
 #, kde-format
@@ -560,14 +522,14 @@ msgstr "&Tekst ikone:"
 #, kde-format
 msgctxt "@option:check"
 msgid "&Hide text when toolbar shows text alongside icons"
-msgstr "&Sakrij tekst kada alatna traka prikazuje tekst pored ikona "
+msgstr ""
+"&Sakrij tekst kada je alatna traka podešena da prikazuje tekst pored ikona"
 
-# >> @title:window
 #: kedittoolbar.cpp:621
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Toolbars"
-msgstr "Konfigurišite trake sa alatkama"
+msgstr "Podesi alatne trake"
 
 #: kedittoolbar.cpp:684
 #, kde-format
@@ -575,24 +537,23 @@ msgid ""
 "Do you really want to reset all toolbars of this application to their "
 "default? The changes will be applied immediately."
 msgstr ""
-"Å½elite li zaista da vratite sve trake alatki u ovom programu na "
-"podrazumijevano? Promjene Ä‡e odmah biti primijenjene."
+"Želite li zaista vratiti sve alatne trake ove aplikacije na zadane postavke? "
+"Promjene će se odmah primijeniti."
 
-# >> @title:window
 #: kedittoolbar.cpp:685
 #, kde-format
 msgid "Reset Toolbars"
-msgstr "Resetovanje alatnih traka"
+msgstr "Vrati zadane postavke alatnih traka"
 
 #: kedittoolbar.cpp:686
 #, kde-format
 msgid "Reset"
-msgstr "Resetuj"
+msgstr "Vrati zadano"
 
 #: kedittoolbar.cpp:1007
 #, kde-format
 msgid "&Toolbar:"
-msgstr "Alatna &traka:"
+msgstr "&Alatna traka:"
 
 #. i18n("&New"), this);
 #. new_toolbar->setPixmap(BarIcon("document-new", KIconLoader::SizeSmall));
@@ -616,32 +577,27 @@ msgstr "Filter"
 msgid "Curr&ent actions:"
 msgstr "&Trenutne radnje:"
 
-# >> @title:window
 #: kedittoolbar.cpp:1072
-#, fuzzy, kde-format
-#| msgid "Change Icon"
+#, kde-format
 msgctxt "@action:button"
 msgid "Change &Icon…"
-msgstr "Promjena ikone"
+msgstr "Promijeni &ikonu…"
 
-# >> @title:window
 #: kedittoolbar.cpp:1081
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Change Text"
+#, kde-format
 msgctxt "@action:button"
 msgid "Change Te&xt…"
-msgstr "Promjeni teksta "
+msgstr "Promijeni t&ekst…"
 
 #: kedittoolbar.cpp:1223
 #, kde-format
 msgid "--- separator ---"
-msgstr "--- razdvajaÄ ---"
+msgstr "--- razdvajač ---"
 
 #: kedittoolbar.cpp:1224
 #, kde-format
 msgid "--- expanding spacer ---"
-msgstr "--- odstojnik za proširenje ---"
+msgstr "--- proširivi razmak ---"
 
 #: kedittoolbar.cpp:1246
 #, kde-format
@@ -654,7 +610,7 @@ msgstr "%1"
 msgid ""
 "This element will be replaced with all the elements of an embedded component."
 msgstr ""
-"Ovaj element Ä‡e biti zamijenjen svim elementima ugnijeÅ¾Ä‘ene komponente."
+"Ovaj element će biti zamijenjen svim elementima ugniježđene komponente."
 
 #: kedittoolbar.cpp:1276
 #, kde-format
@@ -664,7 +620,7 @@ msgstr "<Stapanje>"
 #: kedittoolbar.cpp:1278
 #, kde-format
 msgid "<Merge %1>"
-msgstr "<stapanje %1>"
+msgstr "<Stapanje %1>"
 
 #: kedittoolbar.cpp:1288
 #, kde-format
@@ -672,8 +628,8 @@ msgid ""
 "This is a dynamic list of actions. You can move it, but if you remove it you "
 "will not be able to re-add it."
 msgstr ""
-"Ovo je dinamiÄki spisak radnji. MoÅ¾ete ga pomijerati, ali ako ga uklonite "
-"neÄ‡ete moÄ‡i ponovo da ga dodate."
+"Ovo je dinamički spisak radnji. Možete ga premještati, ali ako ga uklonite, "
+"nećete ga moći ponovo dodati."
 
 #: kedittoolbar.cpp:1289
 #, kde-format
@@ -686,17 +642,16 @@ msgctxt "@label Action tooltip in toolbar editor, below the action list"
 msgid "%1"
 msgstr "%1"
 
-# >> @title:window
 #: kedittoolbar.cpp:1643
 #, kde-format
 msgid "Change Icon"
-msgstr "Promjena ikone"
+msgstr "Promijeni ikonu"
 
 #. i18n: ectx: Menu (help)
 #: khelpmenu.cpp:172 ui_standards.rc:179
 #, kde-format
 msgid "&Help"
-msgstr "Po&moÄ‡"
+msgstr "Po&moć"
 
 #: kkeysequencewidget.cpp:147
 #, kde-format
@@ -705,30 +660,28 @@ msgid ""
 "Click on the button, then enter the shortcut like you would in the program.\n"
 "Example for Ctrl+A: hold the Ctrl key and press A."
 msgstr ""
-"Kliknite na dugme, a zatim unesite prečicu kao u programu.\n"
-" Primer za Ctrl+A: držite taster Ctrl i pritisnite A."
+"Kliknite na dugme pa unesite prečicu kao u programu.\n"
+"Primjer za Ctrl+A: držite tipku Ctrl i pritisnite A."
 
 #: kkeysequencewidget.cpp:151
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Clear"
+#, kde-format
 msgctxt "@action:button"
 msgid "Clear"
-msgstr "OÄisti"
+msgstr "Očisti"
 
 #: kkeysequencewidget.cpp:170
 #, kde-format
 msgctxt "%1 is the number of conflicts"
 msgid "Shortcut Conflict"
 msgid_plural "Shortcut Conflicts"
-msgstr[0] "Sukob preÄica"
-msgstr[1] "Sukob preÄica"
-msgstr[2] "Sukob preÄica"
+msgstr[0] "Sukob prečica"
+msgstr[1] "Sukobi prečica"
+msgstr[2] "Sukobi prečica"
 
 #: kkeysequencewidget.cpp:174
 #, kde-format
 msgid "Shortcut '%1' for action '%2'\n"
-msgstr "PreÄice '%1' za radnju â€ž%2â€œ\n"
+msgstr "Prečica „%1“ za radnju „%2“\n"
 
 #: kkeysequencewidget.cpp:179
 #, kde-format
@@ -742,30 +695,30 @@ msgid_plural ""
 "Do you want to assign an empty shortcut to these actions?\n"
 "%3"
 msgstr[0] ""
-"Prečica „%2“ je dvosmislena sa sledećom prečicom.\n"
-" Da li želite da dodelite praznu prečicu ovoj radnji?\n"
-" %3"
+"Prečica „%2“ u sukobu je sa sljedećom prečicom.\n"
+"Želite li ukloniti prečicu dodijeljenu ovoj radnji?\n"
+"%3"
 msgstr[1] ""
-"Prečica „%2“ je dvosmislena sa sledećim prečicama.\n"
-" Da li želite da dodelite praznu prečicu ovim radnjama?\n"
-" %3"
+"Prečica „%2“ u sukobu je sa sljedećim prečicama.\n"
+"Želite li ukloniti prečice dodijeljene ovim radnjama?\n"
+"%3"
 msgstr[2] ""
-"Prečica „%2“ je dvosmislena sa sledećim prečicama.\n"
-" Da li želite da dodelite praznu prečicu ovim radnjama?\n"
-" %3"
+"Prečica „%2“ u sukobu je sa sljedećim prečicama.\n"
+"Želite li ukloniti prečice dodijeljene ovim radnjama?\n"
+"%3"
 
 #: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296
 #: kkeysequencewidget.cpp:358
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
-msgstr "Ponovo dodijeli "
+msgstr "Ponovo dodijeli"
 
 #: kkeysequencewidget.cpp:194
 #, kde-format
 msgctxt "@title:window"
 msgid "Shortcut conflict"
-msgstr "Sukob prečica "
+msgstr "Sukob prečica"
 
 #: kkeysequencewidget.cpp:196
 #, kde-format
@@ -773,14 +726,13 @@ msgid ""
 "<qt>The '%1' key combination is already used by the <b>%2</b> action."
 "<br>Please select a different one.</qt>"
 msgstr ""
-"<qt>Kombinaciju tastera <shortcut>%1</shortcut> veÄ‡ koristi radnja <b>%2</"
-"b>.<br/>Izaberite drugu kombinaciju.</qt>"
+"<qt>Kombinaciju tipki „%1“ već koristi radnja <b>%2</b>.<br>Odaberite drugu "
+"kombinaciju.</qt>"
 
 #: kkeysequencewidget.cpp:276
-#, fuzzy, kde-format
-#| msgid "Shortcut '%1' in Application %2 for action %3\n"
+#, kde-format
 msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
-msgstr "PreÄica %1 u programu %2 za radnju %3\n"
+msgstr "Prečica „%1“ u aplikaciji „%2“ za radnju „%3“\n"
 
 #: kkeysequencewidget.cpp:285
 #, kde-format
@@ -790,23 +742,23 @@ msgctxt ""
 msgid "The shortcut '%2' conflicts with the following key combination:\n"
 msgid_plural ""
 "The shortcut '%2' conflicts with the following key combinations:\n"
-msgstr[0] "PreÄica '%2' u sukobu je s narednom kombinacijom tastera:\n"
-msgstr[1] "PreÄica '%2' u sukobu je s narednim kombinacijama tastera:\n"
-msgstr[2] "PreÄica '%2' u sukobu je s narednim kombinacijama tastera:\n"
+msgstr[0] "Prečica „%2“ u sukobu je sa sljedećom kombinacijom tipki:\n"
+msgstr[1] "Prečica „%2“ u sukobu je sa sljedećim kombinacijama tipki:\n"
+msgstr[2] "Prečica „%2“ u sukobu je sa sljedećim kombinacijama tipki:\n"
 
 #: kkeysequencewidget.cpp:292
 #, kde-format
 msgctxt "%1 is the number of shortcuts with which there is a conflict"
 msgid "Conflict with Registered Global Shortcut"
 msgid_plural "Conflict with Registered Global Shortcuts"
-msgstr[0] "Sukob sa registrovanim globalnim preÄicama"
-msgstr[1] "Sukob sa registrovanim globalnim preÄicama"
-msgstr[2] "Sukob sa registrovanim globalnim preÄicama"
+msgstr[0] "Sukob s registrovanom globalnom prečicom"
+msgstr[1] "Sukob s registrovanim globalnim prečicama"
+msgstr[2] "Sukob s registrovanim globalnim prečicama"
 
 #: kkeysequencewidget.cpp:305
 #, kde-format
 msgid "Reserved Shortcut"
-msgstr "Rezervisana preÄica"
+msgstr "Rezervisana prečica"
 
 #: kkeysequencewidget.cpp:307
 #, kde-format
@@ -815,9 +767,9 @@ msgid ""
 "shortcut.\n"
 "Please choose another one."
 msgstr ""
-"Taster F12 je rezervisan na Windowsu, pa se ne moÅ¾e koristiti kao globalna "
-"preÄica.\n"
-"Izaberite neku drugu."
+"Tipka F12 rezervisana je u sistemu Windows i ne može se koristiti kao "
+"globalna prečica.\n"
+"Odaberite drugu."
 
 #: kkeysequencewidget.cpp:350
 #, kde-format
@@ -832,21 +784,21 @@ msgid ""
 "some applications use.\n"
 "Do you really want to use it as a global shortcut as well?"
 msgstr ""
-"Kombinacija tastera '%1' veÄ‡ je dodijeljena standardnoj radnji â€ž%2â€œ, "
-"koju koriste neki programi.\n"
-"Å½elite li zaista da je koristite i kao globalnu preÄicu?"
+"Kombinacija tipki „%1“ već je dodijeljena standardnoj radnji „%2“, koju "
+"koriste neke aplikacije.\n"
+"Želite li je zaista koristiti i kao globalnu prečicu?"
 
 #: kkeysequencewidget.cpp:396
 #, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
-msgstr "Ulaz"
+msgstr "Unos"
 
 #: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
 #, kde-format
 msgctxt "No shortcut defined"
 msgid "None"
-msgstr "nijedna"
+msgstr "Nijedna"
 
 #: klicensedialog_p.cpp:33
 #, kde-format
@@ -858,13 +810,15 @@ msgstr "Ugovor o licenci"
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Samir RibiÄ‡,Ademovic Saudin,Vedran Ljubovic"
+msgstr "Samir Ribić,Ademovic Saudin,Vedran Ljubovic,Bolja škola"
 
 #: kmainwindow.cpp:264
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "samir.ribic@etf.unsa.ba,sademovic1@etf.unsa.ba,vljubovic@smartnet.ba"
+msgstr ""
+"samir.ribic@etf.unsa.ba,sademovic1@etf.unsa.ba,vljubovic@smartnet.ba,"
+"boljaskola@proton.me"
 
 #: kmenumenuhandler_p.cpp:37
 #, kde-format
@@ -872,96 +826,90 @@ msgid "Add to Toolbar"
 msgstr "Dodaj na alatnu traku"
 
 #: kmenumenuhandler_p.cpp:224
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Configure Shortcut..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure Shortcut…"
-msgstr "Podesi prečicu..."
+msgstr "Podesi prečicu…"
 
 #: kshortcuteditwidget.cpp:58
 #, kde-format
 msgctxt "@option:radio"
 msgid "Default:"
-msgstr "Podrazumijevana: "
+msgstr "Podrazumijevana:"
 
 #: kshortcuteditwidget.cpp:65
 #, kde-format
 msgctxt "@option:radio"
 msgid "Custom:"
-msgstr "Posebna: "
+msgstr "Prilagođena:"
 
 #: kshortcutschemeseditor.cpp:32
 #, kde-format
 msgctxt "@title:group"
 msgid "Shortcut Schemes"
-msgstr "Šeme prečica"
+msgstr "Šeme prečica"
 
 #: kshortcutschemeseditor.cpp:37
 #, kde-format
 msgid "Current scheme:"
-msgstr "TekuÄ‡a Å¡ema:"
+msgstr "Trenutna šema:"
 
 #: kshortcutschemeseditor.cpp:47
 #, kde-format
 msgctxt "@action:button"
 msgid "New…"
-msgstr ""
+msgstr "Nova…"
 
 #: kshortcutschemeseditor.cpp:50
 #, kde-format
 msgctxt "@action:button"
 msgid "Delete"
-msgstr "ObriÅ¡i"
+msgstr "Izbriši"
 
 #: kshortcutschemeseditor.cpp:53
 #, kde-format
 msgctxt "@action:button"
 msgid "More Actions"
-msgstr "Još radnji "
+msgstr "Još radnji"
 
 #: kshortcutschemeseditor.cpp:58
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save shortcuts to scheme"
-msgstr "Sačuvajte prečice za šemu"
+msgstr "Sačuvaj prečice u šemi"
 
 #: kshortcutschemeseditor.cpp:62
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Export Scheme..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Export Scheme…"
-msgstr "Izvezi šemu..."
+msgstr "Izvezi šemu…"
 
 #: kshortcutschemeseditor.cpp:66
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Import Scheme..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Import Scheme…"
-msgstr "Uvezi šemu..."
+msgstr "Uvezi šemu…"
 
 #: kshortcutschemeseditor.cpp:115
 #, kde-format
 msgctxt "@title:window"
 msgid "Name for New Scheme"
-msgstr "Ime nove šeme"
+msgstr "Naziv nove šeme"
 
 #: kshortcutschemeseditor.cpp:115
 #, kde-format
 msgid "Name for new scheme:"
-msgstr "Ime za novu Å¡emu:"
+msgstr "Naziv nove šeme:"
 
 #: kshortcutschemeseditor.cpp:115
 #, kde-format
 msgid "New Scheme"
-msgstr "Nova Å¡ema"
+msgstr "Nova šema"
 
 #: kshortcutschemeseditor.cpp:121
 #, kde-format
 msgid "A scheme with this name already exists."
-msgstr "Istoimena Å¡ema veÄ‡ postoji."
+msgstr "Istoimena šema već postoji."
 
 #: kshortcutschemeseditor.cpp:151
 #, kde-format
@@ -969,35 +917,36 @@ msgid ""
 "Do you really want to delete the scheme %1?\n"
 "Note that this will not remove any system wide shortcut schemes."
 msgstr ""
-"Å½elite li zaista da obriÅ¡ete Å¡emu â€ž%1â€œ?\n"
-"Ovo neÄ‡e ukloniti Å¡eme preÄica vaÅ¾eÄ‡e Å¡irom sistema."
+"Želite li zaista izbrisati šemu „%1“?\n"
+"Imajte na umu da se time neće ukloniti nijedna šema prečica koja važi za "
+"cijeli sistem."
 
 #: kshortcutschemeseditor.cpp:187
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Shortcuts"
-msgstr "Izvezi Prečice"
+msgstr "Izvezi prečice"
 
 #: kshortcutschemeseditor.cpp:187 kshortcutschemeseditor.cpp:202
 #, kde-format
 msgid "Shortcuts (*.shortcuts)"
-msgstr "Prečice (*.prečice)"
+msgstr "Prečice (*.shortcuts)"
 
 #: kshortcutschemeseditor.cpp:202
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Shortcuts"
-msgstr "Uvezite prečice"
+msgstr "Uvezi prečice"
 
 #: kshortcutschemeseditor.cpp:213
 #, kde-format
 msgid "Shortcut scheme successfully saved."
-msgstr "Šema prečice je uspešno sačuvana."
+msgstr "Šema prečica je uspješno sačuvana."
 
 #: kshortcutschemeseditor.cpp:216
 #, kde-format
 msgid "Error saving the shortcut scheme."
-msgstr "Greška pri čuvanju šeme prečice."
+msgstr "Greška pri čuvanju šeme prečica."
 
 #: kshortcutsdialog.cpp:70
 #, kde-format
@@ -1005,19 +954,19 @@ msgid ""
 "The current shortcut scheme is modified. Save before switching to the new "
 "one?"
 msgstr ""
-"TekuÄ‡a Å¡ema preÄica je izmijenjena. Snimiti je prije prebacivanja na novu?"
+"Trenutna šema prečica je izmijenjena. Želite li je sačuvati prije prelaska "
+"na novu?"
 
 #: kshortcutsdialog.cpp:124
 #, kde-format
 msgid "Manage &Schemes"
 msgstr "Upravljaj &šemama"
 
-# >> @title:window
 #: kshortcutsdialog.cpp:151
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Keyboard Shortcuts"
-msgstr "Konfigurišite prečice na tastaturi"
+msgstr "Podesi prečice na tastaturi"
 
 #. i18n: ectx: property (whatsThis), widget (KTreeWidgetSearchLineWidget, searchFilter)
 #: kshortcutsdialog.ui:16
@@ -1026,8 +975,8 @@ msgid ""
 "Search interactively for shortcut names (e.g. Copy) or combination of keys "
 "(e.g. Ctrl+C) by typing them here."
 msgstr ""
-"Interaktivno traÅ¾enje po imenu preÄice (npr. â€žKopirajâ€œ) ili kombinaciji "
-"tastera (npr. Ctrl+C)."
+"Ovdje možete pretraživati prečice dok tipkate njihov naziv (npr. „Kopiraj“) "
+"ili kombinaciju tipki (npr. Ctrl+C)."
 
 #. i18n: ectx: property (whatsThis), widget (QTreeWidget, list)
 #: kshortcutsdialog.ui:23
@@ -1037,77 +986,70 @@ msgid ""
 "(e.g. 'Copy') shown in the left column and keys or combination of keys (e.g. "
 "Ctrl+V) shown in the right column."
 msgstr ""
-"Spisak preÄica sa tastature, tj. veza izmeÄ‘u radnji (npr. â€žKopirajâ€œ) "
-"prikazanih u lijevoj koloni, i tastera ili kombinacija tastera (npr. Ctrl+V) "
-"prikazanih u desnoj koloni."
+"Ovdje je prikazan spisak dodjela tipki. U lijevoj koloni su radnje (npr. "
+"„Kopiraj“), a u desnoj tipke ili kombinacije tipki (npr. Ctrl+V) koje su im "
+"dodijeljene."
 
-# >> @title:column
 #. i18n: ectx: property (text), widget (QTreeWidget, list)
 #: kshortcutsdialog.ui:33
 #, kde-format
 msgid "Action"
-msgstr "radnja"
+msgstr "Radnja"
 
-# >> @title:column
 #. i18n: ectx: property (text), widget (QTreeWidget, list)
 #: kshortcutsdialog.ui:38
 #, kde-format
 msgid "Shortcut"
-msgstr "preÄica"
+msgstr "Prečica"
 
-# >> @title:column Alternative shortcut
 #. i18n: ectx: property (text), widget (QTreeWidget, list)
 #: kshortcutsdialog.ui:43
 #, kde-format
 msgid "Alternate"
-msgstr "alternativna"
+msgstr "Alternativna"
 
-# >> @title:column Alternative shortcut
 #. i18n: ectx: property (text), widget (QTreeWidget, list)
 #: kshortcutsdialog.ui:48
 #, kde-format
 msgid "Global"
-msgstr "globalna"
+msgstr "Globalna"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, list)
 #: kshortcutsdialog.ui:53
 #, kde-format
 msgid "Global Alternate"
-msgstr "glob. alternativna"
+msgstr "Alternativna globalna"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, list)
 #: kshortcutsdialog.ui:58
 #, kde-format
 msgid "Mouse Button Gesture"
-msgstr "gest dugmadima miÅ¡a"
+msgstr "Gesta dugmetom miša"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, list)
 #: kshortcutsdialog.ui:63
 #, kde-format
 msgid "Mouse Shape Gesture"
-msgstr "gest pokretom miÅ¡a"
+msgstr "Gesta pokretom miša"
 
 #: kshortcutseditor.cpp:526
 #, kde-format
 msgctxt "header for an applications shortcut list"
 msgid "Shortcuts for %1"
-msgstr "PreÄice za %1"
+msgstr "Prečice za %1"
 
-# >> Main shortcut
 #. i18n: ectx: property (text), widget (QLabel, priLabel)
 #: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
 #, kde-format
 msgid "Main:"
 msgstr "Glavna:"
 
-# >> Alternate shortcut
 #. i18n: ectx: property (text), widget (QLabel, altLabel)
 #: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
 #, kde-format
 msgid "Alternate:"
 msgstr "Alternativna:"
 
-# >> Global shortcut
 #: kshortcutseditor.cpp:548
 #, kde-format
 msgid "Global:"
@@ -1116,7 +1058,7 @@ msgstr "Globalna:"
 #: kshortcutseditor.cpp:549
 #, kde-format
 msgid "Global alternate:"
-msgstr "Globalna alternativa:"
+msgstr "Alternativna globalna:"
 
 #: kshortcutseditor.cpp:565
 #, kde-format
@@ -1126,9 +1068,8 @@ msgstr "Naziv radnje"
 #: kshortcutseditor.cpp:569
 #, kde-format
 msgid "Shortcuts"
-msgstr "PreÄice"
+msgstr "Prečice"
 
-# >! Disambiguate
 #: kshortcutseditor.cpp:573
 #, kde-format
 msgid "Description"
@@ -1144,18 +1085,18 @@ msgstr "%1"
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Language"
-msgstr "Konfigurišite jezik"
+msgstr "Podesi jezik"
 
 #: kswitchlanguagedialog_p.cpp:142
 #, kde-format
 msgid "Please choose the language which should be used for this application:"
-msgstr "Izaberite jezik koji Å¾elite da koristite za ovaj program:"
+msgstr "Odaberite jezik koji želite koristiti u ovoj aplikaciji:"
 
 #: kswitchlanguagedialog_p.cpp:169
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Fallback Language"
-msgstr "Dodajte rezervni jezik"
+msgstr "Dodaj rezervni jezik"
 
 #: kswitchlanguagedialog_p.cpp:170
 #, kde-format
@@ -1164,8 +1105,8 @@ msgid ""
 "Adds one more language which will be used if other translations do not "
 "contain a proper translation."
 msgstr ""
-"Dodaje još jedan jezik koji će se koristiti ako drugi prevodi ne sadrže "
-"odgovarajući prevod."
+"Dodaje još jedan jezik koji će se koristiti ako prijevodi na drugim jezicima "
+"ne sadrže odgovarajući prijevod."
 
 #: kswitchlanguagedialog_p.cpp:262 kswitchlanguagedialog_p.cpp:283
 #, kde-format
@@ -1173,8 +1114,8 @@ msgid ""
 "The language for this application has been changed. The change will take "
 "effect the next time the application is started."
 msgstr ""
-"Jezik ovog programa je izmijenjen. Promjena Ä‡e se iskazati po sljedeÄ‡em "
-"pokretanju programa."
+"Jezik aplikacije je promijenjen. Promjena će se primijeniti pri sljedećem "
+"pokretanju aplikacije."
 
 #: kswitchlanguagedialog_p.cpp:263
 #, kde-format
@@ -1185,7 +1126,7 @@ msgstr "Jezik aplikacije je promijenjen"
 #: kswitchlanguagedialog_p.cpp:284
 #, kde-format
 msgid "Application Language Changed"
-msgstr "Promijenjen jezik programa"
+msgstr "Jezik aplikacije je promijenjen"
 
 #: kswitchlanguagedialog_p.cpp:363
 #, kde-format
@@ -1195,7 +1136,7 @@ msgstr "Glavni jezik:"
 #: kswitchlanguagedialog_p.cpp:363
 #, kde-format
 msgid "Fallback language:"
-msgstr "Pozadinski jezik:"
+msgstr "Rezervni jezik:"
 
 #: kswitchlanguagedialog_p.cpp:378
 #, kde-format
@@ -1210,8 +1151,7 @@ msgid ""
 "This is the main application language which will be used first, before any "
 "other languages."
 msgstr ""
-"Ovo je glavni jezik aplikacije koji će se koristiti prvi, pre svih drugih "
-"jezika."
+"Ovo je glavni jezik aplikacije, koji se koristi prije svih ostalih jezika."
 
 #: kswitchlanguagedialog_p.cpp:385
 #, kde-format
@@ -1220,8 +1160,8 @@ msgid ""
 "This is the language which will be used if any previous languages do not "
 "contain a proper translation."
 msgstr ""
-"Ovo je jezik koji će se koristiti ako neki prethodni jezici ne sadrže "
-"odgovarajući prevod."
+"Aplikacija koristi ovaj jezik ako odgovarajući prijevod na prethodno "
+"navedenim jezicima nije dostupan."
 
 #: ktoolbar.cpp:311 ktoolbar.cpp:318
 #, kde-format
@@ -1233,7 +1173,7 @@ msgstr "Postavke alatne trake"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Show Text"
-msgstr "PrikaÅ¾i tekst"
+msgstr "Prikaži tekst"
 
 #: ktoolbar.cpp:320
 #, kde-format
@@ -1245,30 +1185,30 @@ msgstr "Orijentacija"
 #, kde-format
 msgctxt "toolbar position string"
 msgid "Top"
-msgstr "vrh"
+msgstr "Vrh"
 
 #: ktoolbar.cpp:326
 #, kde-format
 msgctxt "toolbar position string"
 msgid "Left"
-msgstr "lijevo"
+msgstr "Lijevo"
 
 #: ktoolbar.cpp:329
 #, kde-format
 msgctxt "toolbar position string"
 msgid "Right"
-msgstr "desno"
+msgstr "Desno"
 
 #: ktoolbar.cpp:332
 #, kde-format
 msgctxt "toolbar position string"
 msgid "Bottom"
-msgstr "dno"
+msgstr "Dno"
 
 #: ktoolbar.cpp:343
 #, kde-format
 msgid "Text Position"
-msgstr "PoloÅ¾aj teksta"
+msgstr "Položaj teksta"
 
 #: ktoolbar.cpp:345
 #, kde-format
@@ -1297,40 +1237,39 @@ msgstr "Tekst ispod ikona"
 #: ktoolbar.cpp:365
 #, kde-format
 msgid "Icon Size"
-msgstr "VeliÄina ikona"
+msgstr "Veličina ikona"
 
 #: ktoolbar.cpp:367
 #, kde-format
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
-msgstr "podrazumijevane"
+msgstr "Podrazumijevane"
 
 #: ktoolbar.cpp:387 ktoolbar.cpp:411
 #, kde-format
 msgid "Small (%1x%2)"
-msgstr "male (%1Ã—%2)"
+msgstr "Male (%1×%2)"
 
 #: ktoolbar.cpp:389 ktoolbar.cpp:413
 #, kde-format
 msgid "Medium (%1x%2)"
-msgstr "srednje (%1Ã—%2)"
+msgstr "Srednje (%1×%2)"
 
 #: ktoolbar.cpp:391 ktoolbar.cpp:415
 #, kde-format
 msgid "Large (%1x%2)"
-msgstr "velike (%1Ã—%2)"
+msgstr "Velike (%1×%2)"
 
 #: ktoolbar.cpp:393 ktoolbar.cpp:417
 #, kde-format
 msgid "Huge (%1x%2)"
-msgstr "ogromne (%1Ã—%2)"
+msgstr "Ogromne (%1×%2)"
 
 #: ktoolbar.cpp:443
 #, kde-format
 msgid "Lock Toolbar Positions"
-msgstr "ZakljuÄaj poloÅ¾aje alatnih traka"
+msgstr "Zaključaj položaje alatnih traka"
 
-# >> @title:mijenu
 #: ktoolbarhandler.cpp:93
 #, kde-format
 msgid "Toolbars Shown"
@@ -1341,7 +1280,7 @@ msgstr "Prikazane alatne trake"
 msgctxt ""
 "@info:tooltip %1 is the tooltip of an action, %2 is its keyboard shorcut"
 msgid "%1 (%2)"
-msgstr "%1 (%2) "
+msgstr "%1 (%2)"
 
 #: ktooltiphelper.cpp:279
 #, kde-format
@@ -1349,7 +1288,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "<small><font color=\"%1\">Press <b>Shift</b> for more Info.</font></small>"
 msgstr ""
-"<small><font color=\"%1\">Pritisnite <b>Shift</b> za više Informacija.</"
+"<small><font color=\"%1\">Pritisnite <b>Shift</b> za više informacija.</"
 "font></small>"
 
 #: ktooltiphelper.cpp:295
@@ -1364,43 +1303,36 @@ msgstr ""
 #: kundoactions.cpp:30
 #, kde-format
 msgid "Redo"
-msgstr "Vrati"
+msgstr "Ponovi"
 
 #: kundoactions.cpp:49
 #, kde-format
 msgid "Undo"
-msgstr "PoniÅ¡ti"
+msgstr "Poništi"
 
 #: kxmlguibuilder.cpp:173 kxmlguibuilder.cpp:352
 #, kde-format
 msgid "No text"
 msgstr "Bez teksta"
 
-# >> @title:column
 #: kxmlguiwindow.cpp:203
-#, fuzzy, kde-format
-#| msgid "Find Actionâ€¦"
+#, kde-format
 msgid "Find Action…"
-msgstr "Pronađite radnjuâ€¦"
+msgstr "Pronađi radnju…"
 
 #: kxmlguiwindow.cpp:572
-#, fuzzy, kde-format
-#| msgid ""
-#| "There are two actions (%1, %2) that want to use the same shortcut (%3). "
-#| "This is most probably a bug. Please report it in <a href='https://bugs."
-#| "kde.org'>bugs.kde.org</a>"
+#, kde-format
 msgid ""
 "There are two actions (%1, %2) that want to use the same shortcut (%3). This "
 "is most probably a bug. Please report it in <a href=\"%4\">%4</a>"
 msgstr ""
-"Postoje dvije radnje (%1, %2) koje žele da koriste istu prečicu (%3). Ovo je "
-"najverovatnije greška. Prijavite je na <a href='https://bugs.kde.org'>bugs."
-"kde.org</a>"
+"Dvije radnje (%1, %2) pokušavaju koristiti istu prečicu (%3). Ovo je "
+"najvjerovatnije greška. Prijavite je na <a href=\"%4\">%4</a>"
 
 #: kxmlguiwindow.cpp:578
 #, kde-format
 msgid "Ambiguous Shortcuts"
-msgstr "Dvosmislene prečice"
+msgstr "Sukob prečica"
 
 #. i18n: ectx: Menu (file)
 #: ui_standards.rc:5
@@ -1412,7 +1344,7 @@ msgstr "&Datoteka"
 #: ui_standards.rc:34
 #, kde-format
 msgid "&Game"
-msgstr "&Igra"
+msgstr "I&gra"
 
 #. i18n: ectx: Menu (edit)
 #: ui_standards.rc:61
@@ -1425,7 +1357,7 @@ msgstr "&Izmijeni"
 #, kde-format
 msgctxt "@title:menu Game move"
 msgid "&Move"
-msgstr "&Pomjeri"
+msgstr "P&otez"
 
 #. i18n: ectx: Menu (view)
 #: ui_standards.rc:102
@@ -1443,7 +1375,7 @@ msgstr "&Kreni"
 #: ui_standards.rc:143
 #, kde-format
 msgid "&Bookmarks"
-msgstr "&ZabiljeÅ¡ke"
+msgstr "&Zabilješke"
 
 #. i18n: ectx: Menu (tools)
 #: ui_standards.rc:149
@@ -1451,18 +1383,17 @@ msgstr "&ZabiljeÅ¡ke"
 msgid "&Tools"
 msgstr "&Alatke"
 
-# >! ctxt: @title:menu standard application menu
 #. i18n: ectx: Menu (settings)
 #: ui_standards.rc:153
 #, kde-format
 msgid "&Settings"
-msgstr "&Podešavanja"
+msgstr "Po&stavke"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: ui_standards.rc:195
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Glavna traka"
+msgstr "Glavna alatna traka"
 
 #~ msgctxt "Reference to website"
 #~ msgid "Please use %1 to report bugs.\n"
