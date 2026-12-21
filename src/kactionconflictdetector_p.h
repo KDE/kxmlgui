@@ -13,6 +13,8 @@
     SPDX-License-Identifier: LGPL-2.0-only
 */
 
+#pragma once
+
 #include <QAction>
 #include <QShortcutEvent>
 
