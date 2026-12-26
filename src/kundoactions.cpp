@@ -14,7 +14,7 @@
 #include <KStandardAction>
 #include <KStandardShortcut>
 
-#include <kactioncollection.h>
+#include "kactioncollection.h"
 
 QAction *KUndoActions::createRedoAction(QUndoStack *undoStack, KActionCollection *actionCollection, const QString &actionName)
 {

@@ -10,7 +10,7 @@
 
 #include <QObject>
 
-#include <kxmlguiclient.h>
+#include "kxmlguiclient.h"
 
 class KXmlGuiWindow;
 
