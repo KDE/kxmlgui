@@ -14,8 +14,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 00:58+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"POT-Creation-Date: 2026-12-26 01:00+0000\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -24,8 +24,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 "X-Launchpad-Export-Date: 2007-11-22 17:44+0000\n"
-"X-Generator: Lokalize 25.08.0\n"
 
 #: kaboutapplicationdialog.cpp:59 kaboutplugindialog.cpp:65
 #, kde-format
@@ -93,14 +93,14 @@ msgid ""
 msgstr ""
 "<html><b>KDE</b> ir vispasaules programmētāju, mākslinieku, rakstnieku, "
 "tulkotāju un citu veidotāju kopiena, kuras mērķis ir <a href=\"%1\">brīvās "
-"programmatūras</a> izstrāde. KDE veido „Plasma“ darbvirsmu, simtiem "
-"programmu un daudzas programmatūras bibliotēkas, kas ir tām pamatā.<br /"
-"><br />KDE ir uz sadarbību vērsts projekts — tā virzību vai galarezultātu "
-"nekontrolē kāda atsevišķa vienība, bet gan mēs strādājam kopā, lai sasniegtu "
-"vienotu mērķi radīt pasaulē labāko brīvo programmatūru. Visi ir aicināti <a "
-"href=\"%2\">pievienoties un iesaistīties</a> KDE projektā, tostarp arī tu."
-"<br /><br />Apmeklē <a href=\"%3\">%3</a>, lai uzzinātu vairāk par KDE "
-"kopienu un mūsu veidoto programmatūru.</html>"
+"programmatūras</a> izstrāde. KDE veido „Plasma“ darbvirsmu, simtiem lietotņu "
+"un daudzas programmatūras bibliotēkas, kas ir tām pamatā.<br /><br />KDE ir "
+"uz sadarbību vērsts projekts — tā virzību vai galarezultātu nekontrolē kāda "
+"atsevišķa vienība, bet gan mēs strādājam kopā, lai sasniegtu vienotu mērķi "
+"radīt pasaulē labāko brīvo programmatūru. Visi ir aicināti <a href="
+"\"%2\">pievienoties un iesaistīties</a> KDE projektā, tostarp arī tu.<br /"
+"><br />Apmeklē <a href=\"%3\">%3</a>, lai uzzinātu vairāk par KDE kopienu un "
+"mūsu veidoto programmatūru.</html>"
 
 #: kaboutkdedialog_p.cpp:66
 #, kde-format
@@ -230,7 +230,7 @@ msgstr "Qt"
 #, kde-format
 msgctxt "@info"
 msgid "Cross-platform application development framework."
-msgstr "Daudzplatformu programmu izstrādes ietvars."
+msgstr "Daudzplatformu lietotņu izstrādes ietvars."
 
 #: kabstractaboutdialog_p.cpp:130
 #, kde-format
@@ -333,7 +333,7 @@ msgctxt "Reference to email address"
 msgid "Please report bugs to %1.\n"
 msgstr "Ziņojiet par kļūdām uz „%1“.\n"
 
-#: kactionconflictdetector_p.h:37
+#: kactionconflictdetector_p.h:39
 #, kde-format
 msgid ""
 "The key sequence '%1' is ambiguous. Use 'Configure Keyboard Shortcuts'\n"
@@ -345,7 +345,7 @@ msgstr ""
 "izvēlnē „Iestatījumi“.\n"
 "Netiks veikta neviena darbība."
 
-#: kactionconflictdetector_p.h:41
+#: kactionconflictdetector_p.h:43
 #, kde-format
 msgctxt "@title:window"
 msgid "Ambiguous shortcut detected"
@@ -368,13 +368,13 @@ msgid ""
 "The application for which you wish to submit a bug report - if incorrect, "
 "please use the Report Bug menu item of the correct application"
 msgstr ""
-"Programma, par kuru vēlaties sūtīt kļūdas ziņojumu — ja tā nav pareizā, "
-"izmantojiet pareizās programmas izvēlnes vienumu „Ziņot par kļūdu“"
+"Lietotne, par kuru vēlaties sūtīt kļūdas ziņojumu — ja tā nav pareizā, "
+"izmantojiet pareizās lietotnes izvēlnes vienumu „Ziņot par kļūdu“"
 
 #: kbugreport.cpp:103
 #, kde-format
 msgid "Application: "
-msgstr "Programma: "
+msgstr "Lietotne: "
 
 #: kbugreport.cpp:113
 #, kde-format
@@ -382,7 +382,7 @@ msgid ""
 "The version of this application - please make sure that no newer version is "
 "available before sending a bug report"
 msgstr ""
-"Šīs programmas versija — pirms kļūdas ziņojuma sūtīšanas pārliecinieties, ka "
+"Šīs lietotnes versija — pirms kļūdas ziņojuma sūtīšanas pārliecinieties, ka "
 "nav pieejama jaunāka versija"
 
 #: kbugreport.cpp:114
@@ -530,7 +530,7 @@ msgid ""
 "Do you really want to reset all toolbars of this application to their "
 "default? The changes will be applied immediately."
 msgstr ""
-"Vai tiešām vēlaties atiestatīt visas šīs programmas rīkjoslas uz noklusējuma "
+"Vai tiešām vēlaties atiestatīt visas šīs lietotnes rīkjoslas uz noklusējuma "
 "stāvokli? Izmaiņas tiks lietotas uzreiz."
 
 #: kedittoolbar.cpp:685
@@ -725,7 +725,7 @@ msgstr ""
 #: kkeysequencewidget.cpp:276
 #, kde-format
 msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
-msgstr "Saīsne „%1“ programmas „%2“ darbībai „%3“\n"
+msgstr "Saīsne „%1“ lietotnes „%2“ darbībai „%3“\n"
 
 #: kkeysequencewidget.cpp:285
 #, kde-format
@@ -768,7 +768,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Conflict with Standard Application Shortcut"
-msgstr "Konflikts ar standarta programmu saīsni"
+msgstr "Konflikts ar standarta lietotņu saīsni"
 
 #: kkeysequencewidget.cpp:352
 #, kde-format
@@ -778,7 +778,7 @@ msgid ""
 "Do you really want to use it as a global shortcut as well?"
 msgstr ""
 "Taustiņu kombinācija „%1“ ir piešķirta arī standarta darbībai „%2“, ko lieto "
-"dažas programmas.\n"
+"dažas lietotnes.\n"
 "Vai tiešām vēlaties to izmantot arī kā globālo saīsni?"
 
 #: kkeysequencewidget.cpp:396
@@ -1080,7 +1080,7 @@ msgstr "Konfigurēt valodu"
 #: kswitchlanguagedialog_p.cpp:142
 #, kde-format
 msgid "Please choose the language which should be used for this application:"
-msgstr "Izvēlieties valodu šai programmai:"
+msgstr "Izvēlieties valodu šai lietotnei:"
 
 #: kswitchlanguagedialog_p.cpp:169
 #, kde-format
@@ -1104,19 +1104,19 @@ msgid ""
 "The language for this application has been changed. The change will take "
 "effect the next time the application is started."
 msgstr ""
-"Šīs programmas valoda ir nomainīta. Izmaiņas stāsies spēkā pēc nākamās "
-"programmas palaišanas."
+"Šīs lietotnes valoda ir nomainīta. Izmaiņas stāsies spēkā pēc nākamās "
+"lietotnes palaišanas."
 
 #: kswitchlanguagedialog_p.cpp:263
 #, kde-format
 msgctxt "@title:window"
 msgid "Application Language Changed"
-msgstr "Programmas valoda ir nomainīta"
+msgstr "Lietotnes valoda ir nomainīta"
 
 #: kswitchlanguagedialog_p.cpp:284
 #, kde-format
 msgid "Application Language Changed"
-msgstr "Programmas valoda ir nomainīta"
+msgstr "Lietotnes valoda ir nomainīta"
 
 #: kswitchlanguagedialog_p.cpp:363
 #, kde-format
@@ -1140,7 +1140,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "This is the main application language which will be used first, before any "
 "other languages."
-msgstr "Šī ir programmas primārā valoda, ko tā lietos pirms citām valodām."
+msgstr "Šī ir lietotnes primārā valoda, ko tā lietos pirms citām valodām."
 
 #: kswitchlanguagedialog_p.cpp:385
 #, kde-format
@@ -1391,7 +1391,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "<html><font size=\"5\">KDE — Esi brīvs!</font></html>"
 
 #, fuzzy
-#~| msgid "The <em>%1</em> windowing system"
 #~ msgid "Windowing system"
 #~ msgstr "<em>%1</em> logu sistēma"
 
@@ -1416,19 +1415,16 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Par %1"
 
 #, fuzzy
-#~| msgid "Change &Icon..."
 #~ msgctxt "@action:button"
 #~ msgid "Change &Icon..."
 #~ msgstr "Mainīt &ikonu..."
 
 #, fuzzy
-#~| msgid "Change Te&xt..."
 #~ msgctxt "@action:button"
 #~ msgid "Change Te&xt..."
 #~ msgstr "Mainīt &tekstu..."
 
 #, fuzzy
-#~| msgid "New..."
 #~ msgctxt "@action:button"
 #~ msgid "New..."
 #~ msgstr "Jauna..."
@@ -1445,7 +1441,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "No:"
 
 #, fuzzy
-#~| msgid "Configure Email..."
 #~ msgctxt "@action:button"
 #~ msgid "Configure Email..."
 #~ msgstr "Konfigurēt e-pastu..."
@@ -1458,56 +1453,46 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Kam:"
 
 #, fuzzy
-#~| msgid "&Send"
 #~ msgctxt "@action:button"
 #~ msgid "&Send"
 #~ msgstr "&Sūtīt"
 
 #, fuzzy
-#~| msgid "Send bug report."
 #~ msgctxt "@info:tooltip"
 #~ msgid "Send bug report."
 #~ msgstr "Nosūtīt kļūdas ziņojumu."
 
 #, fuzzy
-#~| msgid "Send this bug report to %1."
 #~ msgctxt "@info:whatsthis"
 #~ msgid "Send this bug report to %1."
 #~ msgstr "Nosūtīt šo kļūdas ziņojumu uz %1."
 
 #, fuzzy
-#~| msgid "Se&verity"
 #~ msgctxt "@title:group"
 #~ msgid "Se&verity"
 #~ msgstr "Sva&rīgums"
 
 #, fuzzy
-#~| msgid "Critical"
 #~ msgctxt "bug severity"
 #~ msgid "Critical"
 #~ msgstr "Kritiska"
 
 #, fuzzy
-#~| msgid "Grave"
 #~ msgctxt "bug severity"
 #~ msgid "Grave"
 #~ msgstr "Nopietna"
 
 #, fuzzy
-#~| msgctxt "normal severity"
-#~| msgid "Normal"
 #~ msgctxt "bug severity"
 #~ msgid "Normal"
 #~ msgstr "Normāla"
 
 #, fuzzy
-#~| msgid "Wishlist"
 #~ msgctxt "bug severity"
 #~ msgid "Wishlist"
 #~ msgstr "Vēlme"
 
 #, fuzzy
-#~| msgid "Translation"
 #~ msgctxt "bug severity"
 #~ msgid "Translation"
 #~ msgstr "Tulkojums"
@@ -1567,10 +1552,6 @@ msgstr "Galvenā rīkjosla"
 #~ "bojājumiem? Ja nē, lūdzu, izvēlieties mazāku svarīgumu. Paldies.</p>"
 
 #, fuzzy
-#~| msgid ""
-#~| "Unable to send the bug report.\n"
-#~| "Please submit a bug report manually....\n"
-#~| "See http://bugs.kde.org/ for instructions."
 #~ msgid ""
 #~ "Unable to send the bug report.\n"
 #~ "Please submit a bug report manually....\n"
@@ -1591,50 +1572,39 @@ msgstr "Galvenā rīkjosla"
 #~ "rediģēto ziņojumu?"
 
 #, fuzzy
-#~| msgid "Close Message"
 #~ msgctxt "@title:window"
 #~ msgid "Close Message"
 #~ msgstr "Aizvērt ziņojumu"
 
 #, fuzzy
-#~| msgid "Create content on server"
 #~ msgid "Error connecting to server."
 #~ msgstr "Izveido saturu uz servera"
 
 #, fuzzy
-#~| msgid "Not found"
 #~ msgid "Not connected."
 #~ msgstr "Nav atrasts"
 
 #, fuzzy
-#~| msgid "Connection timed out"
 #~ msgid "Connection timed out."
 #~ msgstr "Savienojums noildzis"
 
 #, fuzzy
-#~| msgid "Server: %1"
 #~ msgid "Server said: \"%1\""
 #~ msgstr "Serveris: %1"
 
 #, fuzzy
-#~| msgid "Send bug report."
 #~ msgid "Sends a bug report by email."
 #~ msgstr "Nosūtīt kļūdas ziņojumu."
 
 #, fuzzy
-#~| msgid "The size of the dialog"
 #~ msgid "The subject line of the email."
 #~ msgstr "Dialoga izmērs"
 
 #, fuzzy
-#~| msgid "The email address this bug report is sent to."
 #~ msgid "The email address to send the bug report to."
 #~ msgstr "E-pasta adrese, uz kuru nosūtīt kļūdas ziņojumu."
 
 #, fuzzy
-#~| msgid ""
-#~| "Visit contributor's profile on %1\n"
-#~| "%2"
 #~ msgctxt "@info:tooltip"
 #~ msgid ""
 #~ "Visit contributor's profile on %1\n"
@@ -1644,21 +1614,16 @@ msgstr "Galvenā rīkjosla"
 #~ "%2"
 
 #, fuzzy
-#~| msgid "Could not find '%1' executable."
 #~ msgctxt "The arg is the command kcmshell5"
 #~ msgid "Could not find '%1' executable in PATH."
 #~ msgstr "Nevar atrast izpildāmo failu '%1'."
 
 #, fuzzy
-#~| msgid "Libraries"
 #~ msgctxt "@title:tab"
 #~ msgid "Libraries"
 #~ msgstr "Bibliotēkas"
 
 #, fuzzy
-#~| msgid ""
-#~| "Visit contributor's page\n"
-#~| "%1"
 #~ msgctxt "@info:tooltip"
 #~ msgid ""
 #~ "Visit contributor's page\n"
@@ -1668,9 +1633,6 @@ msgstr "Galvenā rīkjosla"
 #~ "%1"
 
 #, fuzzy
-#~| msgid ""
-#~| "Visit contributor's blog\n"
-#~| "%1"
 #~ msgctxt "@info:tooltip"
 #~ msgid ""
 #~ "Visit contributor's blog\n"
@@ -1696,9 +1658,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Mājaslapa"
 
 #, fuzzy
-#~| msgid ""
-#~| "Please use <a href=\"http://bugs.kde.org\">http://bugs.kde.org</a> to "
-#~| "report bugs.\n"
 #~ msgid ""
 #~ "Please use <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> to "
 #~ "report bugs.\n"
@@ -1707,7 +1666,6 @@ msgstr "Galvenā rīkjosla"
 #~ "org/</a>.\n"
 
 #, fuzzy
-#~| msgid "Please report bugs to <a href=\"mailto:%1\">%2</a>.\n"
 #~ msgid "Please report bugs to <a href=\"%1\">%2</a>.\n"
 #~ msgstr ""
 #~ "Lūdzu, ziņojiet par kļūdām uz e-pastu <a href=\"mailto:%1\">%2</a>.\n"
@@ -1716,13 +1674,11 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Qt neatbalsta jūsu nospiesto taustiņu."
 
 #, fuzzy
-#~| msgid "Unsupported Key"
 #~ msgctxt "@title:window"
 #~ msgid "Unsupported Key"
 #~ msgstr "Neatbalstīts taustiņš"
 
 #, fuzzy
-#~| msgid "Switch Application Language"
 #~ msgctxt "@title:window"
 #~ msgid "Switch Application Language"
 #~ msgstr "Pārslēdz programmas valodu"
@@ -1798,21 +1754,16 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Aizvērt"
 
 #, fuzzy
-#~| msgid ""
-#~| "<html><font size=\"5\">KDE - Be Free!</font><br /><b>Platform Version "
-#~| "%1</b></html>"
 #~ msgid "<html><font size=\"5\">%1</font></html>"
 #~ msgstr ""
 #~ "<html><font size=\"5\">KDE - esiet brīvs!</font><br /><b>Platformas "
 #~ "versija %1</b></html>"
 
 #, fuzzy
-#~| msgid "<br />Version: %1"
 #~ msgid "<b>Version %1</b>"
 #~ msgstr "<br/>Versija: %1"
 
 #, fuzzy
-#~| msgid "Version:"
 #~ msgid "&Version"
 #~ msgstr "Versija:"
 
@@ -1830,9 +1781,6 @@ msgstr "Galvenā rīkjosla"
 #~ "Neizdevās eksportēt īsceļu shēmu, jo eksportēšanas vieta nav derīga."
 
 #, fuzzy
-#~| msgid ""
-#~| "<html><font size=\"5\">%1</font><br/><b>version %2</b><br/>Using KDE %3</"
-#~| "html>"
 #~ msgctxt ""
 #~ "Program name, version and KDE platform version; do not translate "
 #~ "'Development Platform'"
@@ -1901,7 +1849,6 @@ msgstr "Galvenā rīkjosla"
 #~ "Lūdzu, instalējiet KDEPIM/Kontact pakotni."
 
 #, fuzzy
-#~| msgid "Test"
 #~ msgid "TETest"
 #~ msgstr "Pārbaudīt"
 
@@ -2562,7 +2509,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Nepietiekamas atļaujas mērķa mapē."
 
 #, fuzzy
-#~| msgid "Unable to open temporary file."
 #~ msgid "Unable to open temporary file. Error was: %1."
 #~ msgstr "Nevar atvērt pagaidu failu."
 
@@ -4248,8 +4194,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Nodrošinātais serviss nav derīgs"
 
 #, fuzzy
-#~| msgid ""
-#~| "The service '%1' provides no library or the Library key is missing in "
 #~ msgid "The service '%1' provides no library or the Library key is missing"
 #~ msgstr ""
 #~ "Serviss '%1' nenodrošina bibliotēku, vai arī nav norādīta Library atslēga "
@@ -4347,9 +4291,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Rādīt st&āvokļjoslu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Show Statusbar<br /><br />Shows the statusbar, which is the bar at the "
-#~| "bottom of the window used for status information."
 #~ msgid ""
 #~ "Show Statusbar<p>Shows the statusbar, which is the bar at the bottom of "
 #~ "the window used for status information.</p>"
@@ -4361,8 +4302,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "&Jauns"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Create new tag:"
 #~ msgid "Create new document"
 #~ msgstr "Izveidot jaunu birku:"
 
@@ -4376,7 +4315,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "&Saglabāt"
 
 #, fuzzy
-#~| msgid "Close Document"
 #~ msgid "Save document"
 #~ msgstr "Aizvērt dokumentu"
 
@@ -4390,7 +4328,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "&Aizvērt"
 
 #, fuzzy
-#~| msgid "Close Document"
 #~ msgid "Close document"
 #~ msgstr "Aizvērt dokumentu"
 
@@ -4398,8 +4335,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "&Drukāt..."
 
 #, fuzzy
-#~| msgctxt "keyboard-key-name"
-#~| msgid "PrintScreen"
 #~ msgid "Print document"
 #~ msgstr "PrintScreen"
 
@@ -4419,10 +4354,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Atkā&rtot"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "A link to make a donation for a Get Hot New Stuff item (opens a web "
-#~| "browser)"
-#~| msgid "Make a donation"
 #~ msgid "Redo last undone action"
 #~ msgstr "Ziedot"
 
@@ -4436,7 +4367,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "&Ielīmēt"
 
 #, fuzzy
-#~| msgid "Upload content"
 #~ msgid "Paste clipboard content"
 #~ msgstr "Augšupielādēt saturu"
 
@@ -4483,7 +4413,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "&Mērogs..."
 
 #, fuzzy
-#~| msgid "Select a week"
 #~ msgid "Select zoom level"
 #~ msgstr "Izvēlēties nedēļu"
 
@@ -4491,7 +4420,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Pā&rzīmēt"
 
 #, fuzzy
-#~| msgid "&Redisplay"
 #~ msgid "Redisplay document"
 #~ msgstr "Pā&rzīmēt"
 
@@ -4502,7 +4430,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "&Iepriekšējā lapa"
 
 #, fuzzy
-#~| msgid "&Previous Page"
 #~ msgid "Go to previous page"
 #~ msgstr "&Iepriekšējā lapa"
 
@@ -4510,8 +4437,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "&Nākamā lapa"
 
 #, fuzzy
-#~| msgctxt "@action"
-#~| msgid "Go to Line"
 #~ msgid "Go to next page"
 #~ msgstr "Iet uz rindu"
 
@@ -4528,8 +4453,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "&Pirmā lapa"
 
 #, fuzzy
-#~| msgctxt "@action"
-#~| msgid "Go to Line"
 #~ msgid "Go to first page"
 #~ msgstr "Iet uz rindu"
 
@@ -4537,23 +4460,18 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "&Pēdējā lapa"
 
 #, fuzzy
-#~| msgid "&Go to Page..."
 #~ msgid "Go to last page"
 #~ msgstr "&Iet uz lapu..."
 
 #, fuzzy
-#~| msgid "&Back in the Document"
 #~ msgid "Go back in document"
 #~ msgstr "&Atpakaļ dokumentā"
 
 #, fuzzy
-#~| msgctxt "go forward"
-#~| msgid "&Forward"
 #~ msgid "&Forward"
 #~ msgstr "Uz &priekšu"
 
 #, fuzzy
-#~| msgid "&Forward in the Document"
 #~ msgid "Go forward in document"
 #~ msgstr "Uz &priekšu dokumentā"
 
@@ -4567,12 +4485,10 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "&Pareizrakstība..."
 
 #, fuzzy
-#~| msgid "Check Spelling"
 #~ msgid "Check spelling in document"
 #~ msgstr "Pārbaudīt pareizrakstību"
 
 #, fuzzy
-#~| msgid "Show &Menubar"
 #~ msgid "Show or hide menubar"
 #~ msgstr "Rādīt &izvēlnes joslu"
 
@@ -4580,14 +4496,10 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Rādīt &rīkjoslu"
 
 #, fuzzy
-#~| msgctxt "@action"
-#~| msgid "Show Toolbar"
 #~ msgid "Show or hide toolbar"
 #~ msgstr "Rādīt rīkjoslu"
 
 #, fuzzy
-#~| msgctxt "@action"
-#~| msgid "Show Statusbar"
 #~ msgid "Show or hide statusbar"
 #~ msgstr "Rādīt stāvokļjoslu"
 
@@ -4631,31 +4543,26 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Par &KDE"
 
 #, fuzzy
-#~| msgid "Exit F&ull Screen Mode"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Exit F&ull Screen Mode"
 #~ msgstr "Iziet no pilnekrāna &režīma"
 
 #, fuzzy
-#~| msgid "Exit Full Screen"
 #~ msgctxt "@action:intoolbar"
 #~ msgid "Exit Full Screen"
 #~ msgstr "Iziet no pilnekrāna režīma"
 
 #, fuzzy
-#~| msgid "Exit F&ull Screen Mode"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Exit full screen mode"
 #~ msgstr "Iziet no pilnekrāna &režīma"
 
 #, fuzzy
-#~| msgid "F&ull Screen Mode"
 #~ msgctxt "@action:inmenu"
 #~ msgid "F&ull Screen Mode"
 #~ msgstr "Pilnekrāna &režīms"
 
 #, fuzzy
-#~| msgid "Full Screen"
 #~ msgctxt "@action:intoolbar"
 #~ msgid "Full Screen"
 #~ msgstr "Pilnekrāna režīms"
@@ -5042,7 +4949,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Norādiet lietotājvārdu un paroli."
 
 #, fuzzy
-#~| msgid "&Keep password"
 #~ msgid "Use this password:"
 #~ msgstr "&Saglabāt paroli"
 
@@ -6510,8 +6416,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Sudāniešu"
 
 #, fuzzy
-#~| msgctxt "KCharselect unicode block name"
-#~| msgid "Katakana"
 #~ msgctxt "KCharselect unicode block name"
 #~ msgid "Batak"
 #~ msgstr "Katakana"
@@ -6765,8 +6669,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Javiešu"
 
 #, fuzzy
-#~| msgctxt "KCharselect unicode block name"
-#~| msgid "Ethiopic Extended"
 #~ msgctxt "KCharselect unicode block name"
 #~ msgid "Ethiopic Extended-A"
 #~ msgstr "Etiopiešu paplašinātais"
@@ -8620,7 +8522,6 @@ msgstr "Galvenā rīkjosla"
 #~ "%2"
 
 #, fuzzy
-#~| msgid "KDEInit could not launch '%1'."
 #~ msgid "KDEInit could not launch '%1'"
 #~ msgstr "KDEInit nevar palaist '%1'."
 
@@ -9224,11 +9125,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Lūdzu, ievadiet datus par sevi."
 
 #, fuzzy
-#~| msgctxt ""
-#~| "the price of a download item, parameter 1 is the currency, 2 is the price"
-#~| msgid ""
-#~| "This items costs %1 %2.\n"
-#~| "Do you want to buy it?"
 #~ msgctxt ""
 #~ "the price of a download item, parameter 1 is the currency, 2 is the price"
 #~ msgid ""
@@ -9330,7 +9226,6 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Pārrakstīt esošu failu?"
 
 #, fuzzy
-#~| msgid "Download File:"
 #~ msgid "Download File"
 #~ msgstr "Lejupielādēt failu:"
 
@@ -10521,21 +10416,17 @@ msgstr "Galvenā rīkjosla"
 #~ msgstr "Kas &tas ir"
 
 #, fuzzy
-#~| msgid "&OK"
 #~ msgid "OK"
 #~ msgstr "&Labi"
 
 #, fuzzy
-#~| msgid "Cannot open %1 for reading"
 #~ msgid "Cannot open session"
 #~ msgstr "Neizdevās atvērt %1 lasīšanai"
 
 #, fuzzy
-#~| msgid "Cannot seek past eof"
 #~ msgid "Cannot create prompt job!"
 #~ msgstr "Nevar meklēt aiz eof"
 
 #, fuzzy
-#~| msgid "Communication error"
 #~ msgid "Backend communication error"
 #~ msgstr "Sakaru kļūda"
