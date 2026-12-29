@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:55+0000\n"
 "PO-Revision-Date: 2011-11-26 15:12+0400\n"
 "Last-Translator: Ainur Shakirov <ainur.shakirov.tt@gmail.com>\n"
 "Language-Team: Tatar <>\n"
@@ -726,7 +726,7 @@ msgstr "Билгечекне үзгәртү"
 msgid "&Help"
 msgstr "Белешмә"
 
-#: kkeysequencewidget.cpp:147
+#: kkeysequencewidget.cpp:164
 #, fuzzy, kde-format
 #| msgid ""
 #| "Click on the button, then enter the shortcut like you would in the "
@@ -740,7 +740,7 @@ msgstr ""
 "Нажмите на кнопке и введите комбинацию клавиш.\n"
 "Например, для комбинации клавиш Ctrl+A зажмите клавишу Ctrl и нажмите A."
 
-#: kkeysequencewidget.cpp:151
+#: kkeysequencewidget.cpp:168
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Clear"
@@ -748,7 +748,7 @@ msgctxt "@action:button"
 msgid "Clear"
 msgstr "Чистарту"
 
-#: kkeysequencewidget.cpp:170
+#: kkeysequencewidget.cpp:187
 #, kde-format
 msgctxt "%1 is the number of conflicts"
 msgid "Shortcut Conflict"
@@ -756,12 +756,12 @@ msgid_plural "Shortcut Conflicts"
 msgstr[0] "Конфликты комбинаций клавиш"
 msgstr[1] "Конфликты комбинаций клавиш"
 
-#: kkeysequencewidget.cpp:174
+#: kkeysequencewidget.cpp:194
 #, kde-format
 msgid "Shortcut '%1' for action '%2'\n"
 msgstr "Комбинация клавиш «%1» для действия «%2»\n"
 
-#: kkeysequencewidget.cpp:179
+#: kkeysequencewidget.cpp:197
 #, fuzzy, kde-format
 #| msgctxt "%1 is the number of ambigious shortcut clashes (hidden)"
 #| msgid ""
@@ -799,22 +799,22 @@ msgstr[1] ""
 "\n"
 "%3"
 
-#: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296
-#: kkeysequencewidget.cpp:358
+#: kkeysequencewidget.cpp:207 kkeysequencewidget.cpp:314
+#: kkeysequencewidget.cpp:376
 #, fuzzy, kde-format
 #| msgid "Reassign"
 msgctxt "@action:button"
 msgid "Reassign"
 msgstr "Яңа белән бәйләү"
 
-#: kkeysequencewidget.cpp:194
+#: kkeysequencewidget.cpp:212
 #, fuzzy, kde-format
 #| msgid "Shortcut conflict"
 msgctxt "@title:window"
 msgid "Shortcut conflict"
 msgstr "Төймә тезмәләре бәрелештә"
 
-#: kkeysequencewidget.cpp:196
+#: kkeysequencewidget.cpp:214
 #, kde-format
 msgid ""
 "<qt>The '%1' key combination is already used by the <b>%2</b> action."
@@ -823,13 +823,13 @@ msgstr ""
 "<qt>Комбинация клавиш %1 уже связана с действием <b>%2</b>.<br>Выберите "
 "уникальную комбинацию клавиш.</qt>"
 
-#: kkeysequencewidget.cpp:276
+#: kkeysequencewidget.cpp:294
 #, fuzzy, kde-format
 #| msgid "Shortcut '%1' in Application %2 for action %3\n"
 msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
 msgstr "Комбинация клавиш «%1» в приложении %2 для действия «%3»\n"
 
-#: kkeysequencewidget.cpp:285
+#: kkeysequencewidget.cpp:303
 #, kde-format
 msgctxt ""
 "%1 is the number of conflicts (hidden), %2 is the key sequence of the "
@@ -844,7 +844,7 @@ msgstr[1] ""
 "Комбинация клавиш «%2» конфликтует со следующими комбинациями клавиш:\n"
 "Комбинация клавиш «%2» конфликтует со следующей комбинацией клавиш:\n"
 
-#: kkeysequencewidget.cpp:292
+#: kkeysequencewidget.cpp:310
 #, kde-format
 msgctxt "%1 is the number of shortcuts with which there is a conflict"
 msgid "Conflict with Registered Global Shortcut"
@@ -852,12 +852,12 @@ msgid_plural "Conflict with Registered Global Shortcuts"
 msgstr[0] "Конфликт с глобальными комбинациями клавиш"
 msgstr[1] "Конфликт с глобальными комбинациями клавиш"
 
-#: kkeysequencewidget.cpp:305
+#: kkeysequencewidget.cpp:323
 #, kde-format
 msgid "Reserved Shortcut"
 msgstr "Зарезервированная комбинация клавиш"
 
-#: kkeysequencewidget.cpp:307
+#: kkeysequencewidget.cpp:325
 #, kde-format
 msgid ""
 "The F12 key is reserved on Windows, so cannot be used for a global "
@@ -868,14 +868,14 @@ msgstr ""
 "глобальных комбинациях клавиш.\n"
 "Выберите другую комбинацию клавиш."
 
-#: kkeysequencewidget.cpp:350
+#: kkeysequencewidget.cpp:368
 #, fuzzy, kde-format
 #| msgid "Conflict with Standard Application Shortcut"
 msgctxt "@title:window"
 msgid "Conflict with Standard Application Shortcut"
 msgstr "Стандартлы төймә функциясе белән конфликт"
 
-#: kkeysequencewidget.cpp:352
+#: kkeysequencewidget.cpp:370
 #, kde-format
 msgid ""
 "The '%1' key combination is also used for the standard action \"%2\" that "
@@ -886,13 +886,13 @@ msgstr ""
 "во многих программах.\n"
 "Вы действительно хотите использовать эту комбинацию как глобальную?"
 
-#: kkeysequencewidget.cpp:396
+#: kkeysequencewidget.cpp:414
 #, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
 msgstr "Кертү"
 
-#: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
+#: kkeysequencewidget.cpp:416 kshortcuteditwidget.cpp:54
 #, kde-format
 msgctxt "No shortcut defined"
 msgid "None"
@@ -1142,51 +1142,51 @@ msgstr "Тычканның ишарә төймәсе"
 msgid "Mouse Shape Gesture"
 msgstr "Тычканның ишарә сыны"
 
-#: kshortcutseditor.cpp:526
+#: kshortcutseditor.cpp:528
 #, kde-format
 msgctxt "header for an applications shortcut list"
 msgid "Shortcuts for %1"
 msgstr "%1 өчен төймә тезмәсе"
 
 #. i18n: ectx: property (text), widget (QLabel, priLabel)
-#: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
+#: kshortcutseditor.cpp:548 kshortcutwidget.ui:22
 #, kde-format
 msgid "Main:"
 msgstr "Баш:"
 
 #. i18n: ectx: property (text), widget (QLabel, altLabel)
-#: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
+#: kshortcutseditor.cpp:549 kshortcutwidget.ui:52
 #, kde-format
 msgid "Alternate:"
 msgstr "Өстәмә:"
 
-#: kshortcutseditor.cpp:548
+#: kshortcutseditor.cpp:550
 #, kde-format
 msgid "Global:"
 msgstr "Глобаль:"
 
-#: kshortcutseditor.cpp:549
+#: kshortcutseditor.cpp:551
 #, fuzzy, kde-format
 #| msgid "Global Alternate"
 msgid "Global alternate:"
 msgstr "Глобаль өстәмә"
 
-#: kshortcutseditor.cpp:565
+#: kshortcutseditor.cpp:567
 #, kde-format
 msgid "Action Name"
 msgstr "Гамәлнең исеме"
 
-#: kshortcutseditor.cpp:569
+#: kshortcutseditor.cpp:571
 #, kde-format
 msgid "Shortcuts"
 msgstr "Төймә тезмәләре"
 
-#: kshortcutseditor.cpp:573
+#: kshortcutseditor.cpp:575
 #, kde-format
 msgid "Description"
 msgstr "Тасвирлама"
 
-#: kshortcutseditoritem.cpp:33
+#: kshortcutseditoritem.cpp:37
 #, kde-format
 msgctxt "@item:intable Action name in shortcuts configuration"
 msgid "%1"

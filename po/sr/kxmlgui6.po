@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kxmlgui5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:55+0000\n"
 "PO-Revision-Date: 2026-10-07 11:45+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -653,7 +653,7 @@ msgstr "Промена иконице"
 msgid "&Help"
 msgstr "По&моћ"
 
-#: kkeysequencewidget.cpp:147
+#: kkeysequencewidget.cpp:164
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -663,13 +663,13 @@ msgstr ""
 "Кликните на дугме, па унесите пречицу као што бисте у програму.\n"
 "Пример за Ctrl+A: држите тастер Ctrl и притисните A."
 
-#: kkeysequencewidget.cpp:151
+#: kkeysequencewidget.cpp:168
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear"
 msgstr "Очисти"
 
-#: kkeysequencewidget.cpp:170
+#: kkeysequencewidget.cpp:187
 #, kde-format
 msgctxt "%1 is the number of conflicts"
 msgid "Shortcut Conflict"
@@ -679,12 +679,12 @@ msgstr[1] "Сукоб пречица"
 msgstr[2] "Сукоб пречица"
 msgstr[3] "Сукоб пречице"
 
-#: kkeysequencewidget.cpp:174
+#: kkeysequencewidget.cpp:194
 #, kde-format
 msgid "Shortcut '%1' for action '%2'\n"
 msgstr "Пречице %1 за радњу „%2“\n"
 
-#: kkeysequencewidget.cpp:179
+#: kkeysequencewidget.cpp:197
 #, kde-format
 msgctxt "%1 is the number of ambiguous shortcut clashes (hidden)"
 msgid ""
@@ -712,20 +712,20 @@ msgstr[3] ""
 "Желите ли да доделите празну пречицу овој радњи?\n"
 "%3"
 
-#: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296
-#: kkeysequencewidget.cpp:358
+#: kkeysequencewidget.cpp:207 kkeysequencewidget.cpp:314
+#: kkeysequencewidget.cpp:376
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
 msgstr "Поново додели"
 
-#: kkeysequencewidget.cpp:194
+#: kkeysequencewidget.cpp:212
 #, kde-format
 msgctxt "@title:window"
 msgid "Shortcut conflict"
 msgstr "Сукоб пречица"
 
-#: kkeysequencewidget.cpp:196
+#: kkeysequencewidget.cpp:214
 #, kde-format
 msgid ""
 "<qt>The '%1' key combination is already used by the <b>%2</b> action."
@@ -734,12 +734,12 @@ msgstr ""
 "<qt>Комбинацију тастера „%1“ већ користи радња <b>%2</b>.<br/>Изаберите "
 "другу комбинацију.</qt>"
 
-#: kkeysequencewidget.cpp:276
+#: kkeysequencewidget.cpp:294
 #, kde-format
 msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
 msgstr "Пречица „%1“ у програму „%2“ за радњу „%3“\n"
 
-#: kkeysequencewidget.cpp:285
+#: kkeysequencewidget.cpp:303
 #, kde-format
 msgctxt ""
 "%1 is the number of conflicts (hidden), %2 is the key sequence of the "
@@ -752,7 +752,7 @@ msgstr[1] "Пречица %2 у сукобу је с наредним комби
 msgstr[2] "Пречица %2 у сукобу је с наредним комбинацијама тастера:\n"
 msgstr[3] "Пречица %2 у сукобу је с наредном комбинацијом тастера:\n"
 
-#: kkeysequencewidget.cpp:292
+#: kkeysequencewidget.cpp:310
 #, kde-format
 msgctxt "%1 is the number of shortcuts with which there is a conflict"
 msgid "Conflict with Registered Global Shortcut"
@@ -762,12 +762,12 @@ msgstr[1] "Сукоб са регистрованим глобалним пре�
 msgstr[2] "Сукоб са регистрованим глобалним пречицама"
 msgstr[3] "Сукоб са регистрованом глобалном пречицом"
 
-#: kkeysequencewidget.cpp:305
+#: kkeysequencewidget.cpp:323
 #, kde-format
 msgid "Reserved Shortcut"
 msgstr "Резервисана пречица"
 
-#: kkeysequencewidget.cpp:307
+#: kkeysequencewidget.cpp:325
 #, kde-format
 msgid ""
 "The F12 key is reserved on Windows, so cannot be used for a global "
@@ -778,13 +778,13 @@ msgstr ""
 "пречица.\n"
 "Изаберите неку другу."
 
-#: kkeysequencewidget.cpp:350
+#: kkeysequencewidget.cpp:368
 #, kde-format
 msgctxt "@title:window"
 msgid "Conflict with Standard Application Shortcut"
 msgstr "Сукоб са стандардном програмском пречицом"
 
-#: kkeysequencewidget.cpp:352
+#: kkeysequencewidget.cpp:370
 #, kde-format
 msgid ""
 "The '%1' key combination is also used for the standard action \"%2\" that "
@@ -795,13 +795,13 @@ msgstr ""
 "неки програми.\n"
 "Желите ли заиста да је користите и као глобалну пречицу?"
 
-#: kkeysequencewidget.cpp:396
+#: kkeysequencewidget.cpp:414
 #, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
 msgstr "унесите"
 
-#: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
+#: kkeysequencewidget.cpp:416 kshortcuteditwidget.cpp:54
 #, kde-format
 msgctxt "No shortcut defined"
 msgid "None"
@@ -1042,7 +1042,7 @@ msgstr "гест дугмадима миша"
 msgid "Mouse Shape Gesture"
 msgstr "гест покретом миша"
 
-#: kshortcutseditor.cpp:526
+#: kshortcutseditor.cpp:528
 #, kde-format
 msgctxt "header for an applications shortcut list"
 msgid "Shortcuts for %1"
@@ -1050,47 +1050,47 @@ msgstr "Пречице за %1|/|Пречице за $[аку %1]"
 
 # >> Main shortcut
 #. i18n: ectx: property (text), widget (QLabel, priLabel)
-#: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
+#: kshortcutseditor.cpp:548 kshortcutwidget.ui:22
 #, kde-format
 msgid "Main:"
 msgstr "Главна:"
 
 # >> Alternate shortcut
 #. i18n: ectx: property (text), widget (QLabel, altLabel)
-#: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
+#: kshortcutseditor.cpp:549 kshortcutwidget.ui:52
 #, kde-format
 msgid "Alternate:"
 msgstr "Алтернативна:"
 
 # >> Global shortcut
-#: kshortcutseditor.cpp:548
+#: kshortcutseditor.cpp:550
 #, kde-format
 msgid "Global:"
 msgstr "Глобална:"
 
-#: kshortcutseditor.cpp:549
+#: kshortcutseditor.cpp:551
 #, kde-format
 msgid "Global alternate:"
 msgstr "Глобална алтернативна:"
 
-#: kshortcutseditor.cpp:565
+#: kshortcutseditor.cpp:567
 #, kde-format
 msgid "Action Name"
 msgstr "Назив радње"
 
-#: kshortcutseditor.cpp:569
+#: kshortcutseditor.cpp:571
 #, kde-format
 msgid "Shortcuts"
 msgstr "Пречице"
 
-#: kshortcutseditor.cpp:573
+#: kshortcutseditor.cpp:575
 #, kde-format
 msgid "Description"
 msgstr "Опис"
 
 # It may happen that action name was shortened for the toolbar/menu/etc.
 # and has set a "long" name. Use it here if available.
-#: kshortcutseditoritem.cpp:33
+#: kshortcutseditoritem.cpp:37
 #, kde-format
 msgctxt "@item:intable Action name in shortcuts configuration"
 msgid "%1"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kxmlgui\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:55+0000\n"
 "PO-Revision-Date: 2022-07-31 23:12+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -667,7 +667,7 @@ msgstr "İkonu Dəyiş"
 msgid "&Help"
 msgstr "&Kömək"
 
-#: kkeysequencewidget.cpp:147
+#: kkeysequencewidget.cpp:164
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -677,13 +677,13 @@ msgstr ""
 "Bu düyməyə basın və qısayil kombinasiyalarını seçin.\n"
 "Məsələn Ctrl+A üçün CRTL və A düymələrini basın."
 
-#: kkeysequencewidget.cpp:151
+#: kkeysequencewidget.cpp:168
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear"
 msgstr ""
 
-#: kkeysequencewidget.cpp:170
+#: kkeysequencewidget.cpp:187
 #, kde-format
 msgctxt "%1 is the number of conflicts"
 msgid "Shortcut Conflict"
@@ -691,12 +691,12 @@ msgid_plural "Shortcut Conflicts"
 msgstr[0] "Qısayol Ziddiyəti"
 msgstr[1] "Qısayol Ziddiyyətləri"
 
-#: kkeysequencewidget.cpp:174
+#: kkeysequencewidget.cpp:194
 #, kde-format
 msgid "Shortcut '%1' for action '%2'\n"
 msgstr "'%2' əməli üçün '%1' qısayolu\n"
 
-#: kkeysequencewidget.cpp:179
+#: kkeysequencewidget.cpp:197
 #, kde-format
 msgctxt "%1 is the number of ambiguous shortcut clashes (hidden)"
 msgid ""
@@ -716,20 +716,20 @@ msgstr[1] ""
 "Bu fəaliyyətlər üçün boş bir qısayol təyin etmək istəyirsiniz?\n"
 "%3"
 
-#: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296
-#: kkeysequencewidget.cpp:358
+#: kkeysequencewidget.cpp:207 kkeysequencewidget.cpp:314
+#: kkeysequencewidget.cpp:376
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
 msgstr "Yenisini Təyin Et"
 
-#: kkeysequencewidget.cpp:194
+#: kkeysequencewidget.cpp:212
 #, kde-format
 msgctxt "@title:window"
 msgid "Shortcut conflict"
 msgstr "Qısayol ziddiyyəti"
 
-#: kkeysequencewidget.cpp:196
+#: kkeysequencewidget.cpp:214
 #, kde-format
 msgid ""
 "<qt>The '%1' key combination is already used by the <b>%2</b> action."
@@ -738,12 +738,12 @@ msgstr ""
 "<qt>'%1'düymə kombinasiyası artıq <b>%2</b> üçün təyin edilib. <br>Başqa "
 "birini seçin.</qt>"
 
-#: kkeysequencewidget.cpp:276
+#: kkeysequencewidget.cpp:294
 #, kde-format
 msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
 msgstr "\"%3\" əməli üçün \"%2\" tətbiqində \"%1\" qısa yolu\n"
 
-#: kkeysequencewidget.cpp:285
+#: kkeysequencewidget.cpp:303
 #, kde-format
 msgctxt ""
 "%1 is the number of conflicts (hidden), %2 is the key sequence of the "
@@ -756,7 +756,7 @@ msgstr[0] ""
 msgstr[1] ""
 "Bu '%2' qısayolu aşağıdakı düymə kombinasiyaları ilə ziddiyyət təşkil edir:\n"
 
-#: kkeysequencewidget.cpp:292
+#: kkeysequencewidget.cpp:310
 #, kde-format
 msgctxt "%1 is the number of shortcuts with which there is a conflict"
 msgid "Conflict with Registered Global Shortcut"
@@ -764,12 +764,12 @@ msgid_plural "Conflict with Registered Global Shortcuts"
 msgstr[0] "Qeydiyyata Alınan Qlobal Qısayolla Ziddiyət"
 msgstr[1] "Qeydiyyata Alınan Qlobal Qısayollarla Ziddiyət"
 
-#: kkeysequencewidget.cpp:305
+#: kkeysequencewidget.cpp:323
 #, kde-format
 msgid "Reserved Shortcut"
 msgstr "Rezerv Olunan Qısayolu"
 
-#: kkeysequencewidget.cpp:307
+#: kkeysequencewidget.cpp:325
 #, kde-format
 msgid ""
 "The F12 key is reserved on Windows, so cannot be used for a global "
@@ -780,13 +780,13 @@ msgstr ""
 "oluna bilməz.\n"
 "Başqasını seçin."
 
-#: kkeysequencewidget.cpp:350
+#: kkeysequencewidget.cpp:368
 #, kde-format
 msgctxt "@title:window"
 msgid "Conflict with Standard Application Shortcut"
 msgstr "Standart Tətbiq Qısayolları ilə ziddiyyət"
 
-#: kkeysequencewidget.cpp:352
+#: kkeysequencewidget.cpp:370
 #, kde-format
 msgid ""
 "The '%1' key combination is also used for the standard action \"%2\" that "
@@ -797,13 +797,13 @@ msgstr ""
 "üçün istifadə olunur.\n"
 "Siz bu kombinasiyanı qlobal olaraq istifadə etmək istəyirsinizmi?"
 
-#: kkeysequencewidget.cpp:396
+#: kkeysequencewidget.cpp:414
 #, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
 msgstr "Daxil Et"
 
-#: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
+#: kkeysequencewidget.cpp:416 kshortcuteditwidget.cpp:54
 #, kde-format
 msgctxt "No shortcut defined"
 msgid "None"
@@ -1044,50 +1044,50 @@ msgstr "Siçan Düyməsinin Jestləri"
 msgid "Mouse Shape Gesture"
 msgstr "Siçan Çizgi Jesti"
 
-#: kshortcutseditor.cpp:526
+#: kshortcutseditor.cpp:528
 #, kde-format
 msgctxt "header for an applications shortcut list"
 msgid "Shortcuts for %1"
 msgstr "%1 üçün Qısayol"
 
 #. i18n: ectx: property (text), widget (QLabel, priLabel)
-#: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
+#: kshortcutseditor.cpp:548 kshortcutwidget.ui:22
 #, kde-format
 msgid "Main:"
 msgstr "Əsas:"
 
 #. i18n: ectx: property (text), widget (QLabel, altLabel)
-#: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
+#: kshortcutseditor.cpp:549 kshortcutwidget.ui:52
 #, kde-format
 msgid "Alternate:"
 msgstr "Alternativ:"
 
-#: kshortcutseditor.cpp:548
+#: kshortcutseditor.cpp:550
 #, kde-format
 msgid "Global:"
 msgstr "Qlobal:"
 
-#: kshortcutseditor.cpp:549
+#: kshortcutseditor.cpp:551
 #, kde-format
 msgid "Global alternate:"
 msgstr "Qlobal Alternativ"
 
-#: kshortcutseditor.cpp:565
+#: kshortcutseditor.cpp:567
 #, kde-format
 msgid "Action Name"
 msgstr "Fəaliyyət Adı"
 
-#: kshortcutseditor.cpp:569
+#: kshortcutseditor.cpp:571
 #, kde-format
 msgid "Shortcuts"
 msgstr "Qısayol"
 
-#: kshortcutseditor.cpp:573
+#: kshortcutseditor.cpp:575
 #, kde-format
 msgid "Description"
 msgstr "İzahat"
 
-#: kshortcutseditoritem.cpp:33
+#: kshortcutseditoritem.cpp:37
 #, kde-format
 msgctxt "@item:intable Action name in shortcuts configuration"
 msgid "%1"

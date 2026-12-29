@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:55+0000\n"
 "PO-Revision-Date: 2021-08-19 11:55+0000\n"
 "Last-Translator: Subin Siby <subins2000@gmail.com>\n"
 "Language-Team: SMC <smc.org.in>\n"
@@ -658,7 +658,7 @@ msgstr "ചിഹ്നം മാറ്റുക"
 msgid "&Help"
 msgstr "സഹായം (&H)"
 
-#: kkeysequencewidget.cpp:147
+#: kkeysequencewidget.cpp:164
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -668,7 +668,7 @@ msgstr ""
 "ബട്ടണിൽ ക്ലിക്കുചെയ്യുക, തുടർന്ന് പ്രോഗ്രാമിനായി നൽകേണ്ട കുറുക്കുവഴി നൽകുക.\n"
 "Ctrl+A- യ്ക്കുള്ള ഉദാഹരണം: Ctrl കീ അമർത്തിപ്പിടിച്ച് A അമർത്തുക."
 
-#: kkeysequencewidget.cpp:151
+#: kkeysequencewidget.cpp:168
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Clear"
@@ -676,7 +676,7 @@ msgctxt "@action:button"
 msgid "Clear"
 msgstr "വൃത്തിയാക്കുക"
 
-#: kkeysequencewidget.cpp:170
+#: kkeysequencewidget.cpp:187
 #, kde-format
 msgctxt "%1 is the number of conflicts"
 msgid "Shortcut Conflict"
@@ -684,12 +684,12 @@ msgid_plural "Shortcut Conflicts"
 msgstr[0] "കുറുക്കുവഴി പരസ്പര വിരുദ്ധം"
 msgstr[1] "കുറുക്കുവഴികള്‍ പരസ്പര വിരുദ്ധം"
 
-#: kkeysequencewidget.cpp:174
+#: kkeysequencewidget.cpp:194
 #, kde-format
 msgid "Shortcut '%1' for action '%2'\n"
 msgstr "'%2' നടപടിയ്ക്കുള്ള '%1' കുറുക്കുവഴി\n"
 
-#: kkeysequencewidget.cpp:179
+#: kkeysequencewidget.cpp:197
 #, kde-format
 msgctxt "%1 is the number of ambiguous shortcut clashes (hidden)"
 msgid ""
@@ -709,20 +709,20 @@ msgstr[1] ""
 "ഈ പ്രവർത്തനങ്ങൾക്ക് ഒരു ശൂന്യമായ കുറുക്കുവഴി നൽകണോ?\n"
 "%3"
 
-#: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296
-#: kkeysequencewidget.cpp:358
+#: kkeysequencewidget.cpp:207 kkeysequencewidget.cpp:314
+#: kkeysequencewidget.cpp:376
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
 msgstr "വീണ്ടും ഏല്‍പ്പിക്കുക"
 
-#: kkeysequencewidget.cpp:194
+#: kkeysequencewidget.cpp:212
 #, kde-format
 msgctxt "@title:window"
 msgid "Shortcut conflict"
 msgstr "പരസ്‌പരവിരുദ്ധ കുറുക്കുവഴികള്‍"
 
-#: kkeysequencewidget.cpp:196
+#: kkeysequencewidget.cpp:214
 #, kde-format
 msgid ""
 "<qt>The '%1' key combination is already used by the <b>%2</b> action."
@@ -731,13 +731,13 @@ msgstr ""
 "<qt>'%1'കീ കോമ്പിനേഷൻ ഇതിനകം തന്നെ <b>%2 </b> പ്രവർത്തനം ഉപയോഗിക്കുന്നു.<br> ദയവായി "
 "മറ്റൊന്ന് തിരഞ്ഞെടുക്കുക.</qt>"
 
-#: kkeysequencewidget.cpp:276
+#: kkeysequencewidget.cpp:294
 #, fuzzy, kde-format
 #| msgid "Shortcut '%1' in Application %2 for action %3\n"
 msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
 msgstr "%3 ക്ക് ഉള്ള %2 കുറുക്കുവഴി %1 എണ്ണമായി സംഘട്ടിച്ചിരിക്കുന്നു\n"
 
-#: kkeysequencewidget.cpp:285
+#: kkeysequencewidget.cpp:303
 #, kde-format
 msgctxt ""
 "%1 is the number of conflicts (hidden), %2 is the key sequence of the "
@@ -748,7 +748,7 @@ msgid_plural ""
 msgstr[0] "'%2' കുറുക്കുവഴി ഇതുമായി സംഘട്ടിച്ചിരിക്കുന്നു\n"
 msgstr[1] "'%2' കുറുക്കുവഴി ഇവയുമായി സംഘട്ടിച്ചിരിക്കുന്നു\n"
 
-#: kkeysequencewidget.cpp:292
+#: kkeysequencewidget.cpp:310
 #, kde-format
 msgctxt "%1 is the number of shortcuts with which there is a conflict"
 msgid "Conflict with Registered Global Shortcut"
@@ -756,12 +756,12 @@ msgid_plural "Conflict with Registered Global Shortcuts"
 msgstr[0] "പറഞ്ഞുവച്ച ആഗോള കുറുക്കുവഴിയുമായി പരസ്പര വിരുദ്ധം"
 msgstr[1] "പറഞ്ഞുവച്ച ആഗോള കുറുക്കുവഴികളുമായി പരസ്പര വിരുദ്ധം"
 
-#: kkeysequencewidget.cpp:305
+#: kkeysequencewidget.cpp:323
 #, kde-format
 msgid "Reserved Shortcut"
 msgstr "പറഞ്ഞുവച്ച കുറുക്കുവഴി"
 
-#: kkeysequencewidget.cpp:307
+#: kkeysequencewidget.cpp:325
 #, kde-format
 msgid ""
 "The F12 key is reserved on Windows, so cannot be used for a global "
@@ -771,13 +771,13 @@ msgstr ""
 "F12 കീ വിന്‍ഡോസില്‍ പറഞ്ഞുവച്ചിട്ടുള്ളതായതിനാല്‍ ആഗോള കുറുക്കുവഴിയായി ഉപയോഗിയ്ക്കാന്‍ സാധ്യമല്ല.\n"
 "ദയവായി മറ്റൊരെണ്ണം തെരഞ്ഞെടുക്കൂ."
 
-#: kkeysequencewidget.cpp:350
+#: kkeysequencewidget.cpp:368
 #, kde-format
 msgctxt "@title:window"
 msgid "Conflict with Standard Application Shortcut"
 msgstr "തനത് പ്രയോഗ കുറുക്കുവഴിയുമായി പ്രശ്നം"
 
-#: kkeysequencewidget.cpp:352
+#: kkeysequencewidget.cpp:370
 #, kde-format
 msgid ""
 "The '%1' key combination is also used for the standard action \"%2\" that "
@@ -788,13 +788,13 @@ msgstr ""
 "ഉപയോഗിക്കുന്നു.\n"
 "നിങ്ങൾക്ക് ഇത് ഒരു ആഗോള കുറുക്കുവഴിയായി ഉപയോഗിക്കാൻ താൽപ്പര്യമുണ്ടോ?"
 
-#: kkeysequencewidget.cpp:396
+#: kkeysequencewidget.cpp:414
 #, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
 msgstr "ഇന്‍പുട്ട്"
 
-#: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
+#: kkeysequencewidget.cpp:416 kshortcuteditwidget.cpp:54
 #, kde-format
 msgctxt "No shortcut defined"
 msgid "None"
@@ -1035,50 +1035,50 @@ msgstr "മൗസ് ബട്ടൺ ആംഗ്യം"
 msgid "Mouse Shape Gesture"
 msgstr "മൗസിന്റെ ആകൃതി കൊണ്ടുള്ള ആംഗ്യം"
 
-#: kshortcutseditor.cpp:526
+#: kshortcutseditor.cpp:528
 #, kde-format
 msgctxt "header for an applications shortcut list"
 msgid "Shortcuts for %1"
 msgstr "%1 നായുള്ള കുറുക്കുവഴി"
 
 #. i18n: ectx: property (text), widget (QLabel, priLabel)
-#: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
+#: kshortcutseditor.cpp:548 kshortcutwidget.ui:22
 #, kde-format
 msgid "Main:"
 msgstr "പ്രധാനപ്പെട്ട:"
 
 #. i18n: ectx: property (text), widget (QLabel, altLabel)
-#: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
+#: kshortcutseditor.cpp:549 kshortcutwidget.ui:52
 #, kde-format
 msgid "Alternate:"
 msgstr "പകരമായുള്ള:"
 
-#: kshortcutseditor.cpp:548
+#: kshortcutseditor.cpp:550
 #, kde-format
 msgid "Global:"
 msgstr "ആഗോളമായുള്ളത്:"
 
-#: kshortcutseditor.cpp:549
+#: kshortcutseditor.cpp:551
 #, kde-format
 msgid "Global alternate:"
 msgstr "എല്ലായിടത്തും പകരാമായുള്ളത്:"
 
-#: kshortcutseditor.cpp:565
+#: kshortcutseditor.cpp:567
 #, kde-format
 msgid "Action Name"
 msgstr "പ്രവൃത്തിയുട പേരു്"
 
-#: kshortcutseditor.cpp:569
+#: kshortcutseditor.cpp:571
 #, kde-format
 msgid "Shortcuts"
 msgstr "കുറുക്കുവഴികള്‍"
 
-#: kshortcutseditor.cpp:573
+#: kshortcutseditor.cpp:575
 #, kde-format
 msgid "Description"
 msgstr "വിവരണം"
 
-#: kshortcutseditoritem.cpp:33
+#: kshortcutseditoritem.cpp:37
 #, kde-format
 msgctxt "@item:intable Action name in shortcuts configuration"
 msgid "%1"

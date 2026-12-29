@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:55+0000\n"
 "PO-Revision-Date: 2009-12-04 22:09+0100\n"
 "Last-Translator: Mark Kwidzińśczi <mark@linuxcsb.org>\n"
 "Language-Team: Kaszëbsczi <i18n-csb@linuxcsb.org>\n"
@@ -725,7 +725,7 @@ msgstr "Zmieni ikònã"
 msgid "&Help"
 msgstr "Pòmò&c"
 
-#: kkeysequencewidget.cpp:147
+#: kkeysequencewidget.cpp:164
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -733,7 +733,7 @@ msgid ""
 "Example for Ctrl+A: hold the Ctrl key and press A."
 msgstr ""
 
-#: kkeysequencewidget.cpp:151
+#: kkeysequencewidget.cpp:168
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Clear"
@@ -741,7 +741,7 @@ msgctxt "@action:button"
 msgid "Clear"
 msgstr "Wëczëszczë"
 
-#: kkeysequencewidget.cpp:170
+#: kkeysequencewidget.cpp:187
 #, fuzzy, kde-format
 #| msgid "Shortcut conflict"
 msgctxt "%1 is the number of conflicts"
@@ -751,13 +751,13 @@ msgstr[0] "Zwada skrodzëné"
 msgstr[1] "Zwada skrodzëné"
 msgstr[2] "Zwada skrodzëné"
 
-#: kkeysequencewidget.cpp:174
+#: kkeysequencewidget.cpp:194
 #, fuzzy, kde-format
 #| msgid "Shortcut(s) '%1' for action '%2'\n"
 msgid "Shortcut '%1' for action '%2'\n"
 msgstr "Skrodzëna(ë) '%1' dlô dzejaniô '%2'\n"
 
-#: kkeysequencewidget.cpp:179
+#: kkeysequencewidget.cpp:197
 #, fuzzy, kde-format
 #| msgid ""
 #| "The \"%1\" shortcut is ambiguous with the following shortcuts.\n"
@@ -785,22 +785,22 @@ msgstr[2] ""
 "Chcesz dac pùstą skrodzënã do nëch dzejaniów?\n"
 "%2"
 
-#: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296
-#: kkeysequencewidget.cpp:358
+#: kkeysequencewidget.cpp:207 kkeysequencewidget.cpp:314
+#: kkeysequencewidget.cpp:376
 #, fuzzy, kde-format
 #| msgid "Reassign"
 msgctxt "@action:button"
 msgid "Reassign"
 msgstr "Przëpiszë"
 
-#: kkeysequencewidget.cpp:194
+#: kkeysequencewidget.cpp:212
 #, fuzzy, kde-format
 #| msgid "Shortcut conflict"
 msgctxt "@title:window"
 msgid "Shortcut conflict"
 msgstr "Zwada skrodzëné"
 
-#: kkeysequencewidget.cpp:196
+#: kkeysequencewidget.cpp:214
 #, kde-format
 msgid ""
 "<qt>The '%1' key combination is already used by the <b>%2</b> action."
@@ -809,13 +809,13 @@ msgstr ""
 "<qt>Kòmbinacëjô klawiszów %1 òsta przëpisónô do dzejaniô \"%2\".\n"
 "Proszã wëbrac niebrëkòwóną kòmbinacëjã klawiszów.</qt>"
 
-#: kkeysequencewidget.cpp:276
+#: kkeysequencewidget.cpp:294
 #, fuzzy, kde-format
 #| msgid "Shortcut(s) '%1' for action '%2'\n"
 msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
 msgstr "Skrodzëna(ë) '%1' dlô dzejaniô '%2'\n"
 
-#: kkeysequencewidget.cpp:285
+#: kkeysequencewidget.cpp:303
 #, kde-format
 msgctxt ""
 "%1 is the number of conflicts (hidden), %2 is the key sequence of the "
@@ -827,7 +827,7 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
-#: kkeysequencewidget.cpp:292
+#: kkeysequencewidget.cpp:310
 #, fuzzy, kde-format
 #| msgid "Conflict With Registered Global Shortcut"
 msgctxt "%1 is the number of shortcuts with which there is a conflict"
@@ -837,13 +837,13 @@ msgstr[0] "Zwada z registrowóną òglową skrodzëną"
 msgstr[1] "Zwada z registrowóną òglową skrodzëną"
 msgstr[2] "Zwada z registrowóną òglową skrodzëną"
 
-#: kkeysequencewidget.cpp:305
+#: kkeysequencewidget.cpp:323
 #, fuzzy, kde-format
 #| msgid "New Web Shortcut"
 msgid "Reserved Shortcut"
 msgstr "Nowô sécowô skrodzëna"
 
-#: kkeysequencewidget.cpp:307
+#: kkeysequencewidget.cpp:325
 #, kde-format
 msgid ""
 "The F12 key is reserved on Windows, so cannot be used for a global "
@@ -851,14 +851,14 @@ msgid ""
 "Please choose another one."
 msgstr ""
 
-#: kkeysequencewidget.cpp:350
+#: kkeysequencewidget.cpp:368
 #, fuzzy, kde-format
 #| msgid "Conflict with Standard Application Shortcut"
 msgctxt "@title:window"
 msgid "Conflict with Standard Application Shortcut"
 msgstr "Zwada ze sztandardową skrodzëną programë"
 
-#: kkeysequencewidget.cpp:352
+#: kkeysequencewidget.cpp:370
 #, kde-format
 msgid ""
 "The '%1' key combination is also used for the standard action \"%2\" that "
@@ -869,13 +869,13 @@ msgstr ""
 "jaczégò brëkùje jinszô aplikacëjô.\n"
 "Chcesz je pò prôwdze przëpisac do globalnëch skrodzrnów?"
 
-#: kkeysequencewidget.cpp:396
+#: kkeysequencewidget.cpp:414
 #, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
 msgstr "Nowô skrodzënô"
 
-#: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
+#: kkeysequencewidget.cpp:416 kshortcuteditwidget.cpp:54
 #, kde-format
 msgctxt "No shortcut defined"
 msgid "None"
@@ -1123,51 +1123,51 @@ msgstr "Gest knąpą mëszë"
 msgid "Mouse Shape Gesture"
 msgstr "Gest z rësznotą mëszë"
 
-#: kshortcutseditor.cpp:526
+#: kshortcutseditor.cpp:528
 #, kde-format
 msgctxt "header for an applications shortcut list"
 msgid "Shortcuts for %1"
 msgstr "Skrodzëna dlô %1"
 
 #. i18n: ectx: property (text), widget (QLabel, priLabel)
-#: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
+#: kshortcutseditor.cpp:548 kshortcutwidget.ui:22
 #, kde-format
 msgid "Main:"
 msgstr "Przédny:"
 
 #. i18n: ectx: property (text), widget (QLabel, altLabel)
-#: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
+#: kshortcutseditor.cpp:549 kshortcutwidget.ui:52
 #, kde-format
 msgid "Alternate:"
 msgstr "Alternatiwno:"
 
-#: kshortcutseditor.cpp:548
+#: kshortcutseditor.cpp:550
 #, kde-format
 msgid "Global:"
 msgstr "Globalno:"
 
-#: kshortcutseditor.cpp:549
+#: kshortcutseditor.cpp:551
 #, fuzzy, kde-format
 #| msgid "Global Alternate"
 msgid "Global alternate:"
 msgstr "Òglowi alternetiwny"
 
-#: kshortcutseditor.cpp:565
+#: kshortcutseditor.cpp:567
 #, kde-format
 msgid "Action Name"
 msgstr "Miono dzejaniô"
 
-#: kshortcutseditor.cpp:569
+#: kshortcutseditor.cpp:571
 #, kde-format
 msgid "Shortcuts"
 msgstr "Skrodzënë"
 
-#: kshortcutseditor.cpp:573
+#: kshortcutseditor.cpp:575
 #, kde-format
 msgid "Description"
 msgstr "Òpisënk"
 
-#: kshortcutseditoritem.cpp:33
+#: kshortcutseditoritem.cpp:37
 #, kde-format
 msgctxt "@item:intable Action name in shortcuts configuration"
 msgid "%1"

@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kxmlgui\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:55+0000\n"
 "PO-Revision-Date: 2026-09-23 13:08+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -649,7 +649,7 @@ msgstr "Canvi de la icona"
 msgid "&Help"
 msgstr "A&juda"
 
-#: kkeysequencewidget.cpp:147
+#: kkeysequencewidget.cpp:164
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -661,13 +661,13 @@ msgstr ""
 "Exemple per a «Ctrl+A»: manteniu premuda la tecla «Ctrl» mentre premeu la "
 "tecla «A»."
 
-#: kkeysequencewidget.cpp:151
+#: kkeysequencewidget.cpp:168
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear"
 msgstr "Neteja"
 
-#: kkeysequencewidget.cpp:170
+#: kkeysequencewidget.cpp:187
 #, kde-format
 msgctxt "%1 is the number of conflicts"
 msgid "Shortcut Conflict"
@@ -675,12 +675,12 @@ msgid_plural "Shortcut Conflicts"
 msgstr[0] "Conflicte de drecera"
 msgstr[1] "Conflictes de drecera"
 
-#: kkeysequencewidget.cpp:174
+#: kkeysequencewidget.cpp:194
 #, kde-format
 msgid "Shortcut '%1' for action '%2'\n"
 msgstr "Drecera «%1» per a l'acció «%2»\n"
 
-#: kkeysequencewidget.cpp:179
+#: kkeysequencewidget.cpp:197
 #, kde-format
 msgctxt "%1 is the number of ambiguous shortcut clashes (hidden)"
 msgid ""
@@ -700,20 +700,20 @@ msgstr[1] ""
 "Voleu assignar una drecera buida a estes accions?\n"
 "%3"
 
-#: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296
-#: kkeysequencewidget.cpp:358
+#: kkeysequencewidget.cpp:207 kkeysequencewidget.cpp:314
+#: kkeysequencewidget.cpp:376
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
 msgstr "Torna a assignar"
 
-#: kkeysequencewidget.cpp:194
+#: kkeysequencewidget.cpp:212
 #, kde-format
 msgctxt "@title:window"
 msgid "Shortcut conflict"
 msgstr "Conflicte de drecera"
 
-#: kkeysequencewidget.cpp:196
+#: kkeysequencewidget.cpp:214
 #, kde-format
 msgid ""
 "<qt>The '%1' key combination is already used by the <b>%2</b> action."
@@ -722,12 +722,12 @@ msgstr ""
 "<qt>La combinació de tecles «%1» ja l'utilitza l'acció <b>%2</b>.<br>Trieu-"
 "ne una de diferent.</qt>"
 
-#: kkeysequencewidget.cpp:276
+#: kkeysequencewidget.cpp:294
 #, kde-format
 msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
 msgstr "Drecera «%1» en l'aplicació «%2» per a l'acció «%3»\n"
 
-#: kkeysequencewidget.cpp:285
+#: kkeysequencewidget.cpp:303
 #, kde-format
 msgctxt ""
 "%1 is the number of conflicts (hidden), %2 is the key sequence of the "
@@ -740,7 +740,7 @@ msgstr[0] ""
 msgstr[1] ""
 "La drecera «%2» entra en conflicte amb les combinacions de tecles següents:\n"
 
-#: kkeysequencewidget.cpp:292
+#: kkeysequencewidget.cpp:310
 #, kde-format
 msgctxt "%1 is the number of shortcuts with which there is a conflict"
 msgid "Conflict with Registered Global Shortcut"
@@ -748,12 +748,12 @@ msgid_plural "Conflict with Registered Global Shortcuts"
 msgstr[0] "Conflicte amb una drecera global registrada"
 msgstr[1] "Conflicte amb dreceres globals registrades"
 
-#: kkeysequencewidget.cpp:305
+#: kkeysequencewidget.cpp:323
 #, kde-format
 msgid "Reserved Shortcut"
 msgstr "Drecera reservada"
 
-#: kkeysequencewidget.cpp:307
+#: kkeysequencewidget.cpp:325
 #, kde-format
 msgid ""
 "The F12 key is reserved on Windows, so cannot be used for a global "
@@ -765,13 +765,13 @@ msgstr ""
 "Trieu-ne una altra."
 
 # Es refereix a una drecera estàndard de les aplicacions, en general. No d'una aplicació concreta.
-#: kkeysequencewidget.cpp:350
+#: kkeysequencewidget.cpp:368
 #, kde-format
 msgctxt "@title:window"
 msgid "Conflict with Standard Application Shortcut"
 msgstr "Conflicte amb una drecera estàndard d'aplicació"
 
-#: kkeysequencewidget.cpp:352
+#: kkeysequencewidget.cpp:370
 #, kde-format
 msgid ""
 "The '%1' key combination is also used for the standard action \"%2\" that "
@@ -782,13 +782,13 @@ msgstr ""
 "utilitzen algunes aplicacions.\n"
 "Segur que també voleu utilitzar-la com a drecera global?"
 
-#: kkeysequencewidget.cpp:396
+#: kkeysequencewidget.cpp:414
 #, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
 msgstr "Entrada"
 
-#: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
+#: kkeysequencewidget.cpp:416 kshortcuteditwidget.cpp:54
 #, kde-format
 msgctxt "No shortcut defined"
 msgid "None"
@@ -1028,50 +1028,50 @@ msgstr "Gest del botó del ratolí"
 msgid "Mouse Shape Gesture"
 msgstr "Gest de forma del ratolí"
 
-#: kshortcutseditor.cpp:526
+#: kshortcutseditor.cpp:528
 #, kde-format
 msgctxt "header for an applications shortcut list"
 msgid "Shortcuts for %1"
 msgstr "Dreceres per a %1"
 
 #. i18n: ectx: property (text), widget (QLabel, priLabel)
-#: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
+#: kshortcutseditor.cpp:548 kshortcutwidget.ui:22
 #, kde-format
 msgid "Main:"
 msgstr "Principal:"
 
 #. i18n: ectx: property (text), widget (QLabel, altLabel)
-#: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
+#: kshortcutseditor.cpp:549 kshortcutwidget.ui:52
 #, kde-format
 msgid "Alternate:"
 msgstr "Alternativa:"
 
-#: kshortcutseditor.cpp:548
+#: kshortcutseditor.cpp:550
 #, kde-format
 msgid "Global:"
 msgstr "Global:"
 
-#: kshortcutseditor.cpp:549
+#: kshortcutseditor.cpp:551
 #, kde-format
 msgid "Global alternate:"
 msgstr "Global alternativa:"
 
-#: kshortcutseditor.cpp:565
+#: kshortcutseditor.cpp:567
 #, kde-format
 msgid "Action Name"
 msgstr "Nom de l'acció"
 
-#: kshortcutseditor.cpp:569
+#: kshortcutseditor.cpp:571
 #, kde-format
 msgid "Shortcuts"
 msgstr "Dreceres"
 
-#: kshortcutseditor.cpp:573
+#: kshortcutseditor.cpp:575
 #, kde-format
 msgid "Description"
 msgstr "Descripció"
 
-#: kshortcutseditoritem.cpp:33
+#: kshortcutseditoritem.cpp:37
 #, kde-format
 msgctxt "@item:intable Action name in shortcuts configuration"
 msgid "%1"

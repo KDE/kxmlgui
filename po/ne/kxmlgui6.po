@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:55+0000\n"
 "PO-Revision-Date: 2007-11-05 15:41+0545\n"
 "Last-Translator: Shyam Krishna Bal <shyamkrishna_bal@yahoo.com>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -723,7 +723,7 @@ msgstr "प्रतिमा परिवर्तन गर्नुहोस�
 msgid "&Help"
 msgstr "मद्दत"
 
-#: kkeysequencewidget.cpp:147
+#: kkeysequencewidget.cpp:164
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -731,14 +731,14 @@ msgid ""
 "Example for Ctrl+A: hold the Ctrl key and press A."
 msgstr ""
 
-#: kkeysequencewidget.cpp:151
+#: kkeysequencewidget.cpp:168
 #, fuzzy, kde-format
 #| msgid "C&lear"
 msgctxt "@action:button"
 msgid "Clear"
 msgstr "खाली गर्नुहोस्"
 
-#: kkeysequencewidget.cpp:170
+#: kkeysequencewidget.cpp:187
 #, fuzzy, kde-format
 #| msgid "Shortcut conflict"
 msgctxt "%1 is the number of conflicts"
@@ -747,13 +747,13 @@ msgid_plural "Shortcut Conflicts"
 msgstr[0] "सर्टकट द्वन्द्व"
 msgstr[1] "सर्टकट द्वन्द्व"
 
-#: kkeysequencewidget.cpp:174
+#: kkeysequencewidget.cpp:194
 #, fuzzy, kde-format
 #| msgid "Shortcuts"
 msgid "Shortcut '%1' for action '%2'\n"
 msgstr "सर्टकट"
 
-#: kkeysequencewidget.cpp:179
+#: kkeysequencewidget.cpp:197
 #, fuzzy, kde-format
 #| msgid ""
 #| "The '%1' rocker gesture has already been allocated to the \"%2\" action.\n"
@@ -774,22 +774,22 @@ msgstr[1] ""
 "'%1' रकर सङ्केत \"%2\" कार्यमा पहिल्यै मानाङ्कन गरिएको छ ।\n"
 "तपाईँ यसलाई हालको एउटाबाट पुन: मानाङ्कन गर्न चाहनुहुन्छ ?"
 
-#: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296
-#: kkeysequencewidget.cpp:358
+#: kkeysequencewidget.cpp:207 kkeysequencewidget.cpp:314
+#: kkeysequencewidget.cpp:376
 #, fuzzy, kde-format
 #| msgid "Reassign"
 msgctxt "@action:button"
 msgid "Reassign"
 msgstr "फेरि मानाङ्कन गर्नुहोस्"
 
-#: kkeysequencewidget.cpp:194
+#: kkeysequencewidget.cpp:212
 #, fuzzy, kde-format
 #| msgid "Shortcut conflict"
 msgctxt "@title:window"
 msgid "Shortcut conflict"
 msgstr "सर्टकट द्वन्द्व"
 
-#: kkeysequencewidget.cpp:196
+#: kkeysequencewidget.cpp:214
 #, kde-format
 msgid ""
 "<qt>The '%1' key combination is already used by the <b>%2</b> action."
@@ -798,13 +798,13 @@ msgstr ""
 "<qt>'%1' कुञ्जी संयोजन<b>%2</b> कार्यद्वारा पहिल्यै प्रयोग गरिएको छ ।<br>कृपया फरक "
 "एउटा चयन गर्नुहोस् ।</qt>"
 
-#: kkeysequencewidget.cpp:276
+#: kkeysequencewidget.cpp:294
 #, fuzzy, kde-format
 #| msgid "Shortcuts"
 msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
 msgstr "सर्टकट"
 
-#: kkeysequencewidget.cpp:285
+#: kkeysequencewidget.cpp:303
 #, kde-format
 msgctxt ""
 "%1 is the number of conflicts (hidden), %2 is the key sequence of the "
@@ -815,7 +815,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: kkeysequencewidget.cpp:292
+#: kkeysequencewidget.cpp:310
 #, fuzzy, kde-format
 #| msgid "Conflict with Global Shortcut"
 msgctxt "%1 is the number of shortcuts with which there is a conflict"
@@ -824,13 +824,13 @@ msgid_plural "Conflict with Registered Global Shortcuts"
 msgstr[0] "विश्वव्यापी सर्टकटसँग द्वन्द्व"
 msgstr[1] "विश्वव्यापी सर्टकटसँग द्वन्द्व"
 
-#: kkeysequencewidget.cpp:305
+#: kkeysequencewidget.cpp:323
 #, fuzzy, kde-format
 #| msgid "Shortcut"
 msgid "Reserved Shortcut"
 msgstr "सर्टकट"
 
-#: kkeysequencewidget.cpp:307
+#: kkeysequencewidget.cpp:325
 #, kde-format
 msgid ""
 "The F12 key is reserved on Windows, so cannot be used for a global "
@@ -838,14 +838,14 @@ msgid ""
 "Please choose another one."
 msgstr ""
 
-#: kkeysequencewidget.cpp:350
+#: kkeysequencewidget.cpp:368
 #, fuzzy, kde-format
 #| msgid "Conflict with Standard Application Shortcut"
 msgctxt "@title:window"
 msgid "Conflict with Standard Application Shortcut"
 msgstr "मानक अनुप्रयोग सर्टकटसँग द्वन्द्व"
 
-#: kkeysequencewidget.cpp:352
+#: kkeysequencewidget.cpp:370
 #, fuzzy, kde-format
 #| msgid ""
 #| "The '%1' key combination has already been allocated to the standard "
@@ -859,13 +859,13 @@ msgstr ""
 "'%1' कुञ्जी संयोजन \"%2\" मानक कार्यमा पहिल्यै बाँडफाँट गरिएको छ ।\n"
 "तपाईँ हालको कार्यबाट यसलाई फेरि मानाङ्कन गर्न चाहनुहुन्छ ?"
 
-#: kkeysequencewidget.cpp:396
+#: kkeysequencewidget.cpp:414
 #, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
 msgstr "आगत"
 
-#: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
+#: kkeysequencewidget.cpp:416 kshortcuteditwidget.cpp:54
 #, fuzzy, kde-format
 #| msgid "None"
 msgctxt "No shortcut defined"
@@ -1119,7 +1119,7 @@ msgstr "माउस बटन सङ्केत"
 msgid "Mouse Shape Gesture"
 msgstr "माउस आकार सङ्केत"
 
-#: kshortcutseditor.cpp:526
+#: kshortcutseditor.cpp:528
 #, fuzzy, kde-format
 #| msgid "Shortcuts"
 msgctxt "header for an applications shortcut list"
@@ -1127,46 +1127,46 @@ msgid "Shortcuts for %1"
 msgstr "सर्टकट"
 
 #. i18n: ectx: property (text), widget (QLabel, priLabel)
-#: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
+#: kshortcutseditor.cpp:548 kshortcutwidget.ui:22
 #, kde-format
 msgid "Main:"
 msgstr "मुख्य:"
 
 #. i18n: ectx: property (text), widget (QLabel, altLabel)
-#: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
+#: kshortcutseditor.cpp:549 kshortcutwidget.ui:52
 #, kde-format
 msgid "Alternate:"
 msgstr "विकल्प:"
 
-#: kshortcutseditor.cpp:548
+#: kshortcutseditor.cpp:550
 #, fuzzy, kde-format
 #| msgid "Global"
 msgid "Global:"
 msgstr "विश्वब्यापी"
 
-#: kshortcutseditor.cpp:549
+#: kshortcutseditor.cpp:551
 #, fuzzy, kde-format
 #| msgid "Global Alternate"
 msgid "Global alternate:"
 msgstr "विश्वब्यापी विकल्प"
 
-#: kshortcutseditor.cpp:565
+#: kshortcutseditor.cpp:567
 #, fuzzy, kde-format
 #| msgid "Action"
 msgid "Action Name"
 msgstr "कार्य"
 
-#: kshortcutseditor.cpp:569
+#: kshortcutseditor.cpp:571
 #, kde-format
 msgid "Shortcuts"
 msgstr "सर्टकट"
 
-#: kshortcutseditor.cpp:573
+#: kshortcutseditor.cpp:575
 #, kde-format
 msgid "Description"
 msgstr "वर्णन"
 
-#: kshortcutseditoritem.cpp:33
+#: kshortcutseditoritem.cpp:37
 #, kde-format
 msgctxt "@item:intable Action name in shortcuts configuration"
 msgid "%1"

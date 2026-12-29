@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kxmlgui\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:55+0000\n"
 "PO-Revision-Date: 2021-09-20 02:06+0630\n"
 "Last-Translator: ဇေယျာလွင် <lw1nzayar@yandex.com>\n"
 "Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
@@ -654,7 +654,7 @@ msgstr "ဝတ္တူ-မြင်ကွင်း ပြောင်းလဲ�
 msgid "&Help"
 msgstr "&Hအကူအညီ"
 
-#: kkeysequencewidget.cpp:147
+#: kkeysequencewidget.cpp:164
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -662,25 +662,25 @@ msgid ""
 "Example for Ctrl+A: hold the Ctrl key and press A."
 msgstr ""
 
-#: kkeysequencewidget.cpp:151
+#: kkeysequencewidget.cpp:168
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear"
 msgstr ""
 
-#: kkeysequencewidget.cpp:170
+#: kkeysequencewidget.cpp:187
 #, kde-format
 msgctxt "%1 is the number of conflicts"
 msgid "Shortcut Conflict"
 msgid_plural "Shortcut Conflicts"
 msgstr[0] "ဖြတ်လမ်းအငြင်းပွားမှု"
 
-#: kkeysequencewidget.cpp:174
+#: kkeysequencewidget.cpp:194
 #, kde-format
 msgid "Shortcut '%1' for action '%2'\n"
 msgstr "လုပ်ဆောင်ချက် '%2' အတွက် ဖြတ်လမ်း '%1'\n"
 
-#: kkeysequencewidget.cpp:179
+#: kkeysequencewidget.cpp:197
 #, kde-format
 msgctxt "%1 is the number of ambiguous shortcut clashes (hidden)"
 msgid ""
@@ -693,20 +693,20 @@ msgid_plural ""
 "%3"
 msgstr[0] ""
 
-#: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296
-#: kkeysequencewidget.cpp:358
+#: kkeysequencewidget.cpp:207 kkeysequencewidget.cpp:314
+#: kkeysequencewidget.cpp:376
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
 msgstr "ပြန်လည်ခန့်အပ်"
 
-#: kkeysequencewidget.cpp:194
+#: kkeysequencewidget.cpp:212
 #, kde-format
 msgctxt "@title:window"
 msgid "Shortcut conflict"
 msgstr "အမြန်ခလုတ်အငြင်းပွားဖွယ်ဖြစ်သည်"
 
-#: kkeysequencewidget.cpp:196
+#: kkeysequencewidget.cpp:214
 #, kde-format
 msgid ""
 "<qt>The '%1' key combination is already used by the <b>%2</b> action."
@@ -714,13 +714,13 @@ msgid ""
 msgstr ""
 "<qt>'%1' ကီးတွဲကို <b>%2</b> လုပ်ဆောင်ချက်မှ အသုံးပြုပြီးဖြစ်သည်။<br>အခြားတစ်ခုရွေးပါ။</qt>"
 
-#: kkeysequencewidget.cpp:276
+#: kkeysequencewidget.cpp:294
 #, fuzzy, kde-format
 #| msgid "Shortcut '%1' in Application %2 for action %3\n"
 msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
 msgstr "အပ္ပလီကေးရှင်း %2 တွင် လုပ်ဆောင်ချက် %3 အတွက် ဖြတ်လမ်း %1\n"
 
-#: kkeysequencewidget.cpp:285
+#: kkeysequencewidget.cpp:303
 #, kde-format
 msgctxt ""
 "%1 is the number of conflicts (hidden), %2 is the key sequence of the "
@@ -730,19 +730,19 @@ msgid_plural ""
 "The shortcut '%2' conflicts with the following key combinations:\n"
 msgstr[0] "ဖြတ်လမ်း '%2' သည် အောက်ပါကီးတွဲနှင့် တိုက်နေသည်-\n"
 
-#: kkeysequencewidget.cpp:292
+#: kkeysequencewidget.cpp:310
 #, kde-format
 msgctxt "%1 is the number of shortcuts with which there is a conflict"
 msgid "Conflict with Registered Global Shortcut"
 msgid_plural "Conflict with Registered Global Shortcuts"
 msgstr[0] "စာရင်းသွင်းထားသည့် အများနှင့်သက်ဆိုင်သောအမြန်ခလုတ်ဖြင့် အငြင်းပွားဖွယ်ဖြစ်သည်"
 
-#: kkeysequencewidget.cpp:305
+#: kkeysequencewidget.cpp:323
 #, kde-format
 msgid "Reserved Shortcut"
 msgstr "သုံးစွဲရန်သိမ်း၍ထားသော အမြန်ခလုတ်"
 
-#: kkeysequencewidget.cpp:307
+#: kkeysequencewidget.cpp:325
 #, kde-format
 msgid ""
 "The F12 key is reserved on Windows, so cannot be used for a global "
@@ -753,13 +753,13 @@ msgstr ""
 "အမြန်ခလုတ်အဖြစ်သုံးမရပါ။\n"
 "အခြားတစ်ခုရွေးချယ်ပါ။"
 
-#: kkeysequencewidget.cpp:350
+#: kkeysequencewidget.cpp:368
 #, kde-format
 msgctxt "@title:window"
 msgid "Conflict with Standard Application Shortcut"
 msgstr "သမာရိုးကျအမြန်ခလုတ်နှင့် အငြင်းပွားဖွယ်ဖြစ်သည်"
 
-#: kkeysequencewidget.cpp:352
+#: kkeysequencewidget.cpp:370
 #, kde-format
 msgid ""
 "The '%1' key combination is also used for the standard action \"%2\" that "
@@ -767,13 +767,13 @@ msgid ""
 "Do you really want to use it as a global shortcut as well?"
 msgstr ""
 
-#: kkeysequencewidget.cpp:396
+#: kkeysequencewidget.cpp:414
 #, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
 msgstr "တင်သွင်းမှု"
 
-#: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
+#: kkeysequencewidget.cpp:416 kshortcuteditwidget.cpp:54
 #, kde-format
 msgctxt "No shortcut defined"
 msgid "None"
@@ -1007,50 +1007,50 @@ msgstr "မောက့်စ် ခလုတ် လက်ဟန်"
 msgid "Mouse Shape Gesture"
 msgstr "မောက့်စ် ပုံစံ လက်ဟန်"
 
-#: kshortcutseditor.cpp:526
+#: kshortcutseditor.cpp:528
 #, kde-format
 msgctxt "header for an applications shortcut list"
 msgid "Shortcuts for %1"
 msgstr "%1အတွက် အမြန်ခလုတ်များ"
 
 #. i18n: ectx: property (text), widget (QLabel, priLabel)
-#: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
+#: kshortcutseditor.cpp:548 kshortcutwidget.ui:22
 #, kde-format
 msgid "Main:"
 msgstr "ပင်မ -"
 
 #. i18n: ectx: property (text), widget (QLabel, altLabel)
-#: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
+#: kshortcutseditor.cpp:549 kshortcutwidget.ui:52
 #, kde-format
 msgid "Alternate:"
 msgstr "အခြား -"
 
-#: kshortcutseditor.cpp:548
+#: kshortcutseditor.cpp:550
 #, kde-format
 msgid "Global:"
 msgstr "အများနှင့်သက်ဆိုင်သော -"
 
-#: kshortcutseditor.cpp:549
+#: kshortcutseditor.cpp:551
 #, kde-format
 msgid "Global alternate:"
 msgstr "အများနှင့်သက်ဆိုင်သောအခြား -"
 
-#: kshortcutseditor.cpp:565
+#: kshortcutseditor.cpp:567
 #, kde-format
 msgid "Action Name"
 msgstr "လုပ်ဆောင်ချက်အမည်"
 
-#: kshortcutseditor.cpp:569
+#: kshortcutseditor.cpp:571
 #, kde-format
 msgid "Shortcuts"
 msgstr "အမြန်ခလုတ်များ"
 
-#: kshortcutseditor.cpp:573
+#: kshortcutseditor.cpp:575
 #, kde-format
 msgid "Description"
 msgstr "ဖော်ပြချက်"
 
-#: kshortcutseditoritem.cpp:33
+#: kshortcutseditoritem.cpp:37
 #, kde-format
 msgctxt "@item:intable Action name in shortcuts configuration"
 msgid "%1"

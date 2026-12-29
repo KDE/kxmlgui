@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:55+0000\n"
 "PO-Revision-Date: 2025-09-07 18:32+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -634,7 +634,7 @@ msgstr "சின்னத்தை மாற்று"
 msgid "&Help"
 msgstr "&உதவி"
 
-#: kkeysequencewidget.cpp:147
+#: kkeysequencewidget.cpp:164
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -644,7 +644,7 @@ msgstr ""
 "பட்டனை அழுத்தி, நீங்கள் பயன்படுத்த விரும்பும் சுருக்குவழியை உள்ளிடவும்.\n"
 "Ctrl+A -க்கான உதாரணம்: Ctrl விசையை அழுத்தியபடியே A-ஐ தட்டவும்."
 
-#: kkeysequencewidget.cpp:151
+#: kkeysequencewidget.cpp:168
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Clear"
@@ -652,7 +652,7 @@ msgctxt "@action:button"
 msgid "Clear"
 msgstr "துடைக்க"
 
-#: kkeysequencewidget.cpp:170
+#: kkeysequencewidget.cpp:187
 #, kde-format
 msgctxt "%1 is the number of conflicts"
 msgid "Shortcut Conflict"
@@ -660,12 +660,12 @@ msgid_plural "Shortcut Conflicts"
 msgstr[0] "சுருக்குவழி முரண்பாடு"
 msgstr[1] "சுருக்குவழி முரண்பாடுகள்"
 
-#: kkeysequencewidget.cpp:174
+#: kkeysequencewidget.cpp:194
 #, kde-format
 msgid "Shortcut '%1' for action '%2'\n"
 msgstr "'%2' என்ற செயலுக்கான '%1' என்ற சுருக்குவழி\n"
 
-#: kkeysequencewidget.cpp:179
+#: kkeysequencewidget.cpp:197
 #, kde-format
 msgctxt "%1 is the number of ambiguous shortcut clashes (hidden)"
 msgid ""
@@ -685,20 +685,20 @@ msgstr[1] ""
 "இந்த செயல்களுக்கு இந்த சுருக்குவழி இல்லாதவாறு செய்ய விரும்புகிறீர்களா?\n"
 "%3"
 
-#: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296
-#: kkeysequencewidget.cpp:358
+#: kkeysequencewidget.cpp:207 kkeysequencewidget.cpp:314
+#: kkeysequencewidget.cpp:376
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
 msgstr "இதற்கே அமர்த்து"
 
-#: kkeysequencewidget.cpp:194
+#: kkeysequencewidget.cpp:212
 #, kde-format
 msgctxt "@title:window"
 msgid "Shortcut conflict"
 msgstr "சுருக்குவழி முரண்பாடு"
 
-#: kkeysequencewidget.cpp:196
+#: kkeysequencewidget.cpp:214
 #, kde-format
 msgid ""
 "<qt>The '%1' key combination is already used by the <b>%2</b> action."
@@ -707,12 +707,12 @@ msgstr ""
 "<qt><b>%2</b> என்ற செயல், '%1' என்ற விசைக்கூட்டை ஏற்கனவே பயன்படுத்துகிறது. "
 "<br>வேறொன்றைத் தேர்வு செய்யுங்கள்.</qt>"
 
-#: kkeysequencewidget.cpp:276
+#: kkeysequencewidget.cpp:294
 #, kde-format
 msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
 msgstr "'%2' என்ற செயலியில் '%3' என்ற செயலுக்கான '%1' என்ற சுருக்குவழி\n"
 
-#: kkeysequencewidget.cpp:285
+#: kkeysequencewidget.cpp:303
 #, kde-format
 msgctxt ""
 "%1 is the number of conflicts (hidden), %2 is the key sequence of the "
@@ -723,7 +723,7 @@ msgid_plural ""
 msgstr[0] "கீழ்க்காணும் விசைக் கூட்டோடு '%2' என்ற சுருக்குவழி முரண்படுகிறது':\n"
 msgstr[1] "கீழ்க்காணும் விசைக் கூட்டுக்களோடு '%2' என்ற சுருக்குவழி முரண்படுகிறது':\n"
 
-#: kkeysequencewidget.cpp:292
+#: kkeysequencewidget.cpp:310
 #, kde-format
 msgctxt "%1 is the number of shortcuts with which there is a conflict"
 msgid "Conflict with Registered Global Shortcut"
@@ -731,12 +731,12 @@ msgid_plural "Conflict with Registered Global Shortcuts"
 msgstr[0] "பொதுவான சுருக்குவழியுடன் முரண்பாடு"
 msgstr[1] "பொதுவான சுருக்குவழிகளுடன் முரண்பாடு"
 
-#: kkeysequencewidget.cpp:305
+#: kkeysequencewidget.cpp:323
 #, kde-format
 msgid "Reserved Shortcut"
 msgstr "ஒதுக்கப்பட்ட சுருக்குவழி"
 
-#: kkeysequencewidget.cpp:307
+#: kkeysequencewidget.cpp:325
 #, kde-format
 msgid ""
 "The F12 key is reserved on Windows, so cannot be used for a global "
@@ -747,13 +747,13 @@ msgstr ""
 "முடியாது.\n"
 "வேறொன்றைத் தேர்வு செய்யுங்கள்."
 
-#: kkeysequencewidget.cpp:350
+#: kkeysequencewidget.cpp:368
 #, kde-format
 msgctxt "@title:window"
 msgid "Conflict with Standard Application Shortcut"
 msgstr "வழக்கமான செயலி சுருக்குவழியுடன் முரண்பாடு"
 
-#: kkeysequencewidget.cpp:352
+#: kkeysequencewidget.cpp:370
 #, kde-format
 msgid ""
 "The '%1' key combination is also used for the standard action \"%2\" that "
@@ -764,13 +764,13 @@ msgstr ""
 "வருகிறது.\n"
 "இருப்பினும் இதை நீங்கள் ஒரு பொது சுருக்குவழியாக பயன்படுத்த விரும்புகிறீர்களா?"
 
-#: kkeysequencewidget.cpp:396
+#: kkeysequencewidget.cpp:414
 #, kde-format
 msgctxt "What the user inputs now will be taken as the new shortcut"
 msgid "Input"
 msgstr "உள்ளீடு"
 
-#: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
+#: kkeysequencewidget.cpp:416 kshortcuteditwidget.cpp:54
 #, kde-format
 msgctxt "No shortcut defined"
 msgid "None"
@@ -1005,50 +1005,50 @@ msgstr "சுட்டி பட்டன் சைகை"
 msgid "Mouse Shape Gesture"
 msgstr "சுட்டி வடிவ சைகை"
 
-#: kshortcutseditor.cpp:526
+#: kshortcutseditor.cpp:528
 #, kde-format
 msgctxt "header for an applications shortcut list"
 msgid "Shortcuts for %1"
 msgstr "%1 -க்கான சுருக்குவழிகள்"
 
 #. i18n: ectx: property (text), widget (QLabel, priLabel)
-#: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
+#: kshortcutseditor.cpp:548 kshortcutwidget.ui:22
 #, kde-format
 msgid "Main:"
 msgstr "பிரதான:"
 
 #. i18n: ectx: property (text), widget (QLabel, altLabel)
-#: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
+#: kshortcutseditor.cpp:549 kshortcutwidget.ui:52
 #, kde-format
 msgid "Alternate:"
 msgstr "மாற்று:"
 
-#: kshortcutseditor.cpp:548
+#: kshortcutseditor.cpp:550
 #, kde-format
 msgid "Global:"
 msgstr "பொதுவானது:"
 
-#: kshortcutseditor.cpp:549
+#: kshortcutseditor.cpp:551
 #, kde-format
 msgid "Global alternate:"
 msgstr "பொதுவான மாற்று:"
 
-#: kshortcutseditor.cpp:565
+#: kshortcutseditor.cpp:567
 #, kde-format
 msgid "Action Name"
 msgstr "செயலின் பெயர்"
 
-#: kshortcutseditor.cpp:569
+#: kshortcutseditor.cpp:571
 #, kde-format
 msgid "Shortcuts"
 msgstr "சுருக்குவழிகள்"
 
-#: kshortcutseditor.cpp:573
+#: kshortcutseditor.cpp:575
 #, kde-format
 msgid "Description"
 msgstr "விவரணம்"
 
-#: kshortcutseditoritem.cpp:33
+#: kshortcutseditoritem.cpp:37
 #, kde-format
 msgctxt "@item:intable Action name in shortcuts configuration"
 msgid "%1"
