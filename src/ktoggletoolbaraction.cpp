@@ -61,6 +61,11 @@ bool KToggleToolBarAction::eventFilter(QObject *watched, QEvent *event)
         return false;
     }
 
+    // we arrive here when d->toolBar is already half destructed for other events
+    if (event->type() != QEvent::Hide && event->type() != QEvent::Show) {
+        return false;
+    }
+
     d->beingToggled = true;
 
     if (watched == d->toolBar) {

@@ -23,6 +23,7 @@
 #include <KIconLoader>
 #include <KSharedConfig>
 #include <kmainwindow.h>
+#include <ktoggletoolbaraction.h>
 #include <ktoolbar.h>
 
 // We use the data types below in a QVariant, so Q_DECLARE_METATYPE is needed for them.
@@ -61,6 +62,7 @@ private Q_SLOTS:
     void testToolBarPosition();
     void testXmlGuiSwitching();
     void testKAuthorizedDisableToggleAction();
+    void testKToggleToolBarActionEventFilterDuringDestruction();
 
 Q_SIGNALS:
     void signalAppearanceChanged();
@@ -576,6 +578,16 @@ void tst_KToolBar::testKAuthorizedDisableToggleAction()
     for (KToolBar *toolbar : toolbars) {
         QVERIFY(!toolbar->toggleViewAction()->isEnabled());
     }
+}
+
+void tst_KToolBar::testKToggleToolBarActionEventFilterDuringDestruction()
+{
+    KMainWindow kmw;
+    // Creating a KToolBar directly
+    KToolBar bar(&kmw);
+    QCOMPARE(bar.mainWindow(), &kmw);
+    // Create KToggleToolBarAction that is deleted by the toolbar
+    new KToggleToolBarAction(&bar, QStringLiteral("mainToolBarToogle"), &bar);
 }
 
 bool tst_KToolBar::eventFilter(QObject *watched, QEvent *event)
